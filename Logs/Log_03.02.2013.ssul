@@ -1,0 +1,151 @@
+﻿-=-=-=-=-= Begin write Logs: 03.02.2013 12:56:25 =-=-=-=-=-
+[12:56:25] Process tree has been loaded successfully.
+[12:56:25] The process 'ChatServer.exe' (ID: 1) is ready.
+[12:56:25] The process 'MCS.exe' (ID: 2) is ready.
+[12:56:25] The process 'eDataServer2.exe' (ID: 3) is ready.
+[12:56:25] The process 'eDataServer2.exe' (ID: 4) is ready.
+[12:56:25] The process 'ExDB.exe' (ID: 5) is ready.
+[12:56:25] The process 'TitanJS.exe' (ID: 6) is ready.
+[12:56:25] The process 'GameServer.exe' (ID: 7) is ready.
+[12:56:28] Processes execution has been initialized.
+[12:56:32] Process 'ChatServer.exe' (ID: 1) execution has been initialized.
+[12:56:34] Process 'MCS.exe' (ID: 2) execution has been initialized.
+[12:56:36] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[12:56:37] Process 'eDataServer2.exe' (ID: 4) execution has been initialized.
+[12:56:39] Process 'ExDB.exe' (ID: 5) execution has been initialized.
+[12:56:40] Process 'TitanJS.exe' (ID: 6) execution has been initialized.
+[12:56:52] Process 'GameServer.exe' (ID: 7) execution has been initialized by user.
+[13:26:46] Process 'ChatServer.exe' (ID: 1) execution has been terminated.
+[13:26:46] Process 'MCS.exe' (ID: 2) execution has been terminated.
+[13:26:46] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[13:26:46] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[13:26:46] Process 'ExDB.exe' (ID: 5) execution has been terminated.
+[13:26:46] Process 'TitanJS.exe' (ID: 6) execution has been terminated.
+[13:26:47] Process 'GameServer.exe' (ID: 7) execution has been terminated.
+[13:26:47] Processes execution has been terminated.
+-=-=-=-=-= End write Logs: 03.02.2013 13:26:48 =-=-=-=-=-
+
+
+-=-=-=-=-= Begin write Logs: 03.02.2013 13:26:54 =-=-=-=-=-
+[13:26:54] Process tree has been loaded successfully.
+[13:26:54] The process 'ChatServer.exe' (ID: 1) is ready.
+[13:26:54] The process 'MCS.exe' (ID: 2) is ready.
+[13:26:54] The process 'eDataServer2.exe' (ID: 3) is ready.
+[13:26:54] The process 'eDataServer2.exe' (ID: 4) is ready.
+[13:26:54] The process 'ExDB.exe' (ID: 5) is ready.
+[13:26:54] The process 'TitanJS.exe' (ID: 6) is ready.
+[13:26:54] The process 'GameServer.exe' (ID: 7) is ready.
+[13:26:57] Processes execution has been initialized.
+[13:26:59] Process 'ChatServer.exe' (ID: 1) execution has been initialized.
+[13:27:01] Process 'MCS.exe' (ID: 2) execution has been initialized.
+[13:27:03] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[13:27:04] Process 'eDataServer2.exe' (ID: 4) execution has been initialized.
+[13:27:06] Process 'ExDB.exe' (ID: 5) execution has been initialized.
+[13:27:07] Process 'TitanJS.exe' (ID: 6) execution has been initialized.
+[13:27:12] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[13:30:09] Process 'ChatServer.exe' (ID: 1) execution has been terminated.
+[13:30:09] Process 'MCS.exe' (ID: 2) execution has been terminated.
+[13:30:09] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[13:30:09] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[13:30:09] Process 'ExDB.exe' (ID: 5) execution has been terminated.
+[13:30:09] Process 'TitanJS.exe' (ID: 6) execution has been terminated.
+[13:30:09] Process 'GameServer.exe' (ID: 7) execution has been terminated.
+[13:30:09] Processes execution has been terminated.
+-=-=-=-=-= End write Logs: 03.02.2013 13:30:10 =-=-=-=-=-
+
+
+-=-=-=-=-= Begin write Logs: 03.02.2013 13:33:03 =-=-=-=-=-
+[13:33:03] Process tree has been loaded successfully.
+[13:33:03] The process 'ChatServer.exe' (ID: 1) is ready.
+[13:33:03] The process 'MCS.exe' (ID: 2) is ready.
+[13:33:03] The process 'eDataServer2.exe' (ID: 3) is ready.
+[13:33:04] The process 'eDataServer2.exe' (ID: 4) is ready.
+[13:33:04] The process 'ExDB.exe' (ID: 5) is ready.
+[13:33:04] The process 'TitanJS.exe' (ID: 6) is ready.
+[13:33:04] The process 'GameServer.exe' (ID: 7) is ready.
+[13:33:06] Processes execution has been initialized.
+[13:33:09] Process 'ChatServer.exe' (ID: 1) execution has been initialized.
+[13:33:17] Process 'MCS.exe' (ID: 2) execution has been initialized.
+[13:33:19] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[13:33:20] Process 'eDataServer2.exe' (ID: 4) execution has been initialized.
+[13:33:22] Process 'ExDB.exe' (ID: 5) execution has been initialized.
+[13:33:23] Process 'TitanJS.exe' (ID: 6) execution has been initialized.
+[13:33:27] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[13:44:52] Process 'GameServer.exe' (ID: 7) execution has been terminated by user.
+[13:53:01] Processes execution has been initialized.
+[13:53:04] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[13:53:05] Process 'ChatServer.exe' (ID: 1) execution has been terminated.
+[13:53:05] Process 'MCS.exe' (ID: 2) execution has been terminated.
+[13:53:05] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[13:53:05] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[13:53:05] Process 'ExDB.exe' (ID: 5) execution has been terminated.
+[13:53:05] Process 'TitanJS.exe' (ID: 6) execution has been terminated.
+[13:53:05] Process 'GameServer.exe' (ID: 7) execution has been terminated.
+[13:53:05] Processes execution has been terminated.
+[13:58:49] Processes execution has been initialized.
+[13:58:51] Process 'ChatServer.exe' (ID: 1) execution has been initialized.
+[13:58:54] Process 'MCS.exe' (ID: 2) execution has been initialized.
+[13:58:55] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[13:58:56] Process 'eDataServer2.exe' (ID: 4) execution has been initialized.
+[13:58:58] Process 'ExDB.exe' (ID: 5) execution has been initialized.
+[13:58:59] Process 'TitanJS.exe' (ID: 6) execution has been initialized.
+[13:59:02] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[14:00:16] Process 'ChatServer.exe' (ID: 1) execution has been terminated.
+[14:00:16] Process 'MCS.exe' (ID: 2) execution has been terminated.
+[14:00:16] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[14:00:16] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[14:00:16] Process 'ExDB.exe' (ID: 5) execution has been terminated.
+[14:00:16] Process 'TitanJS.exe' (ID: 6) execution has been terminated.
+[14:00:16] Process 'GameServer.exe' (ID: 7) execution has been terminated.
+[14:00:16] Processes execution has been terminated.
+[14:00:17] Processes execution has been initialized.
+[14:00:19] Process 'ChatServer.exe' (ID: 1) execution has been initialized.
+[14:00:21] Process 'MCS.exe' (ID: 2) execution has been initialized.
+[14:00:22] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[14:00:24] Process 'eDataServer2.exe' (ID: 4) execution has been initialized.
+[14:00:25] Process 'ExDB.exe' (ID: 5) execution has been initialized.
+[14:00:26] Process 'TitanJS.exe' (ID: 6) execution has been initialized.
+[14:00:29] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[14:16:54] Process 'ChatServer.exe' (ID: 1) execution has been terminated.
+[14:16:54] Process 'MCS.exe' (ID: 2) execution has been terminated.
+[14:16:55] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[14:16:55] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[14:16:55] Process 'ExDB.exe' (ID: 5) execution has been terminated.
+[14:16:55] Process 'TitanJS.exe' (ID: 6) execution has been terminated.
+[14:16:55] Process 'GameServer.exe' (ID: 7) execution has been terminated.
+[14:16:55] Processes execution has been terminated.
+-=-=-=-=-= End write Logs: 03.02.2013 14:16:56 =-=-=-=-=-
+
+
+-=-=-=-=-= Begin write Logs: 03.02.2013 14:18:30 =-=-=-=-=-
+[14:18:30] Process tree has been loaded successfully.
+[14:18:30] The process 'ChatServer.exe' (ID: 1) is ready.
+[14:18:30] The process 'MCS.exe' (ID: 2) is ready.
+[14:18:30] The process 'eDataServer2.exe' (ID: 3) is ready.
+[14:18:30] The process 'eDataServer2.exe' (ID: 4) is ready.
+[14:18:30] The process 'ExDB.exe' (ID: 5) is ready.
+[14:18:30] The process 'TitanJS.exe' (ID: 6) is ready.
+[14:18:30] The process 'GameServer.exe' (ID: 7) is ready.
+[14:18:32] Processes execution has been initialized.
+[14:18:35] Process 'ChatServer.exe' (ID: 1) execution has been initialized.
+[14:18:37] Process 'MCS.exe' (ID: 2) execution has been initialized.
+[14:18:39] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[14:18:40] Process 'eDataServer2.exe' (ID: 4) execution has been initialized.
+[14:18:41] Process 'ExDB.exe' (ID: 5) execution has been initialized.
+[14:18:43] Process 'TitanJS.exe' (ID: 6) execution has been initialized.
+[14:18:49] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[14:30:28] Process 'GameServer.exe' (ID: 7) is not active.
+[14:30:33] Process 'GameServer.exe' (ID: 7) has been restarted.
+[14:30:33] Process 'GameServer.exe' (ID: 7) execution has been terminated by user.
+[14:30:43] Process 'GameServer.exe' (ID: 7) execution has been initialized by user.
+[14:38:40] Process 'ChatServer.exe' (ID: 1) execution has been terminated.
+[14:38:40] Process 'MCS.exe' (ID: 2) execution has been terminated.
+[14:38:40] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[14:38:40] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[14:38:40] Process 'ExDB.exe' (ID: 5) execution has been terminated.
+[14:38:40] Process 'TitanJS.exe' (ID: 6) execution has been terminated.
+[14:38:40] Process 'GameServer.exe' (ID: 7) execution has been terminated.
+[14:38:40] Processes execution has been terminated.
+-=-=-=-=-= End write Logs: 03.02.2013 14:38:41 =-=-=-=-=-
+
+

@@ -1,0 +1,7 @@
+[HKEY_LOCAL_MACHINE\SOFTWARE\ODBC\ODBC.INI\ODBC Data Sources]
+"MuOnline"="SQL Server"
+"MuOnlineJoinDB"="SQL Server"
+"USELOG"="SQL Server"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\ODBC\ODBC.INI\ODBC File DSN]
+"DefaultDSNDir"="C:\\Program Files\\Common Files\\ODBC\\Data Sources"

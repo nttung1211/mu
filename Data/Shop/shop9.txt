@@ -1,0 +1,35 @@
+//shop9 - [Noria] Weapon Shop
+
+7 10 5 0 0 1 1 //Vine Helm
+7 11 5 0 0 1 1 //Silk Helm
+7 12 5 0 0 1 1 //Wind Helm
+7 13 5 0 0 1 1 //Spirit Helm
+8 10 5 0 0 1 1 //Vine Armor
+8 11 5 0 0 1 1 //Silk Armor
+8 12 5 0 0 1 1 //Wind Armor
+8 13 5 0 0 1 1 //Spirit Armor
+9 10 5 0 0 1 1 //Vine Pants
+9 11 5 0 0 1 1 //Silk Pants
+9 12 5 0 0 1 1 //Wind Pants
+9 13 5 0 0 1 1 //Spirit Pants
+10 10 5 0 0 1 1 //Vine Gloves
+10 11 5 0 0 1 1 //Silk Gloves
+10 12 5 0 0 1 1 //Wind Gloves
+10 13 5 0 0 1 1 //Spirit Gloves
+11 10 5 0 0 1 1 //Vine Boots
+11 11 5 0 0 1 1 //Silk Boots
+11 12 5 0 0 1 1 //Wind Boots
+11 13 5 0 0 1 1 //Spirit Boots
+4 8 5 0 1 1 1 //Crossbow
+4 9 5 0 1 1 1 //Golden Crossbow
+4 10 5 0 1 1 1 //Arquebus
+6 3 5 0 1 1 1 //Elven Shield
+4 0 5 0 1 1 1 //Short Bow
+4 1 5 0 1 1 1 //Bow
+4 2 5 0 1 1 1 //Elven Bow
+12 8 0 0 0 0 0 //Healing Orb
+12 9 0 0 0 0 0 //Greater Defense Orb
+12 10 0 0 0 0 0 //Greater Damage Orb
+4 7 11 0 0 0 0 //Bolts
+4 15 11 0 0 0 0 //Arrows
+end

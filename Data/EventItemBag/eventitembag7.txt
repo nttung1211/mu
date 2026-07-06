@@ -1,0 +1,64 @@
+////////         mu.reedlan.com          //////////////////////////
+///////////////////////////////////////////////////////////////////
+////////    Silver Medal Drop Settings    /////////////////////////
+///////////////////////////////////////////////////////////////////
+//
+//[Index] [Number][Level] [Skill] [Luck] [Option]
+//
+0	16	8	1	1	1  // Sword of Destruction DK MG
+2	11	8	1	1	1  // Lord Scepter
+2	7	8	1	1	1  // Elemental Mace
+4	16	8	1	1	1  // Saint Crossbow 
+5	6	8	1	1	1  // Resurrection Staff
+4	5	8	0	1	1  // Silver Bow 
+//
+6	5	8	1	1	1  // Dragon Slayer Shield
+6	8	8	1	1	1  // Tower Shield
+6	8	8	1	1	1  // Serpent Shield
+6	10	8	1	1	1  // Large Round Shield
+//
+7	9	8	0	1	1  // Plate Helm DK MG
+8	9	8	0	1	1  // Plate Armor 
+9	9	8	0	1	1  // Plate Pants 
+10	9	8	0	1	1  // Plate Gloves 
+11	9	8	0	1	1  // Plate Bots 
+//
+7	26	8	0	1	1  // Adamantine Helm DL
+8	26	8	0	1	1  // Adamantine Armor 
+9	26	8	0	1	1  // Adamantine Pants 
+10	26	8	0	1	1  // Adamantine Gloves 
+11	26	8	0	1	1  // Adamantine Bots 
+//
+7	3	8	0	1	1  // Legendary Helm DW MG
+8	3	8	0	1	1  // Legendary Armor
+9	3	8	0	1	1  // Legendary Pants
+10	3	8	0	1	1  // Legendary Gloves
+11	3	8	0	1	1  // Legendary bots
+//
+7	1	8	0	1	1  // Dragon Helm DK MG
+8	1	8	0	1	1  // Dragon Armor
+9	1	8	0	1	1  // Dragon Pants
+10	1	8	0	1	1  // Dragon Gloves
+11	1	8	0	1	1  // Dragon Bots
+//
+7	14	8	0	1	0  // Guardian Helm
+8	14	8	0	1	0  // Guardian Armor
+9	14	8	0	1	0  // Guardian Pants
+10	14	8	0	1	0  // Guardian Gloves
+11	14	8	0	1	0  // Guardian Bots
+//
+8	15	8	0	1	1  // Storm Crow Armor 
+9	15	8	0	1	1  // Storm Crow Pants 
+10	15	8	0	1	1  // Storm Crow Gloves 
+11	15	8	0	1	1  // Storm Crow Bots
+
+14 13 0 0 0 0 // Jewel of Bless
+14 14 0 0 0 0 // Jewel of Soul
+12 15 0 0 0 0 // Jewel of Haos
+
+	14	46	0	0	0	0		//Jack O'Lantern Bless Scroll
+	14	47	0	0	0	0	//Jack O'Lantern Rage Scroll
+	14	48	0	0	0	0	//Jack O'Lantern Scream Scroll
+	14	49	0	0	0	0 //Jack O'Lantern Food Scroll
+	14	50	0	0	0	0 //Jack O'Lantern Drink Scroll
+	13	40	0	0	0	0 //Jack O'Lantern Ring

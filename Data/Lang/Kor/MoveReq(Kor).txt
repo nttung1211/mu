@@ -1,0 +1,32 @@
+// Generated from movereq.bmd with MuOnline PentiumTools
+//index	Move Name(server)	Move Name(client)	Zen	Min.Level	GateNumber
+1	"Arena"		"Arena"		1000	150	50
+2	"Lorencia"	"Lorencia"	1000	10	17
+3	"Noria"		"Noria"		1000	10	27
+4	"Devias"	"Devias"	1000	20	22
+5	"Devias2"	"Devias2"	2000	30	72
+6	"Devias3"	"Devias3"	2000	40	73
+8	"Dungeon"	"Dungeon"	3000	55	2
+9	"Dungeon2"	"Dungeon2"	3000	60	6
+10	"Dungeon3"	"Dungeon3"	3500	65	10
+11	"Atlans"	"Atlans"	4000	70	49
+12	"Atlans2"	"Atlans2"	4000	75	75
+13	"Atlans3"	"Atlans3"	4500	80	76
+14	"LostTower"	"LostTower"	5000	85	42
+15	"LostTower2"	"LostTower2"	5000	90	31
+16	"LostTower3"	"LostTower3"	5500	95	33
+17	"LostTower4"	"LostTower4"	5500	100	35
+18	"LostTower5"	"LostTower5"	5500	110	37
+19	"LostTower6"	"LostTower6"	6000	115	39
+20	"LostTower7"	"LostTower7"	6000	120	41
+22	"Aida"		"Aida"		7000	130	119
+23	"Aida2"		"Aida2"		7500	135	140
+24	"Tarkan"	"Tarkan"	9000	140	57
+25	"Tarkan2"	"Tarkan2"	9500	150	77
+26	"--------"	"--------"	0	0	0
+27	"Icarus"	"Icarus"	10000	160	63
+28	"Kanturu"	"Kanturu"	11000	190	138
+29	"Kanturu2"	"Kanturu2"	11500	195	141
+30	"Kanturu3"	"Kanturu3"	12000	195	139
+31	"Crywolf"	"Crywolf"	14000	220	118
+32	"Barracks"	"Barracks"	15000	250	81

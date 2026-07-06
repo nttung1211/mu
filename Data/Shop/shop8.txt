@@ -1,0 +1,21 @@
+// [Davias] Zienna
+//
+7 1 5 0 0 1 1 //Dragon Helm
+7 14 5 0 0 1 1 //Guardian Helm
+6 3 5 0 1 1 1 //Elven Shield
+6 12 5 0 1 1 1 //Bronze Shield
+8 1 5 0 0 1 1 //Dragon Armor
+8 14 5 0 0 1 1 //Guardian Armor
+4 14 5 0 1 1 1 //Aqua Crossbow
+2 4 5 0 1 1 1 //Crystal Morning Star
+9 14 5 0 0 1 1 //Guardian Pants
+9 1 5 0 0 1 1 //Dragon Pants
+4 5 5 0 1 1 1 //Silver Bow
+3 9 5 0 1 1 1 //Bill of Balrog
+10 14 5 0 0 1 1 //Guardian Gloves
+10 1 5 0 0 1 1 //Dragon Gloves
+11 14 5 0 0 1 1 //Guardian Boots
+11 1 5 0 0 1 1 //Dragon Boots
+4 16 5 0 1 1 1 //Saint Crossbow
+0 14 5 0 1 1 1 //Lightning Sword
+end

@@ -1,0 +1,34 @@
+//shop10 - [Noria] Elf
+
+14 1 0 10 0 0 0 //Small Healing Potion
+14 2 0 10 0 0 0 //Medium Healing Potion
+14 3 0 10 0 0 0 //Large Healing Potion
+14 4 0 10 0 0 0 //Small Mana Potion
+14 5 0 10 0 0 0 //Medium Mana Potion
+14 6 0 10 0 0 0 //Large Mana Potion
+14 0 0 0 0 0 0 //Apple
+14 8 0 0 0 0 0 //Antidote
+14 1 0 50 0 0 0 //Small Healing Potion
+14 2 0 50 0 0 0 //Medium Healing Potion
+14 3 0 50 0 0 0 //Large Healing Potion
+14 4 0 50 0 0 0 //Small Mana Potion
+14 5 0 50 0 0 0 //Medium Mana Potion
+14 6 0 50 0 0 0 //Large Mana Potion
+14 9 0 0 0 0 0 //Alcohol
+14 10 0 0 0 0 0 //Town Portal Scroll
+14 1 11 255 0 0 0 //Small Healing Potion
+14 2 11 255 0 0 0 //Medium Healing Potion
+14 3 11 255 0 0 0 //Large Healing Potion
+14 4 11 255 0 0 0 //Small Mana Potion
+14 5 11 255 0 0 0 //Medium Mana Potion
+14 6 11 255 0 0 0 //Large Mana Potion
+13 0 0 0 0 0 0 //Guardian Angel
+13 1 0 0 0 0 0 //Imp
+13 2 0 0 0 0 0 //Horn of Uniria
+4 7 11 255 0 0 0 //Bolts
+4 15 11 255 0 0 0 //Arrows
+14 11 8 0 0 0 0  // Box of Kundun+1+8+0
+14 11 9 0 0 0 0  // Box of Kundun+2+9+0
+14 13 0 255 0 0 0  // Jewel of Bless+0+0
+14 14 0 255 0 0 0  // Jewel of Soul+0+0
+end

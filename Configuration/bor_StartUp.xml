@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Processes>
+  <Process Run="True" Delay="1000" Path="C:\MuServer\ChatServer\ChatServer.exe" Parameters="127.0.0.1" />
+  <Process Run="True" Delay="1000" Path="C:\MuServer\eDataServer1\eDataServer1.exe" Parameters="" />
+  <Process Run="True" Delay="1000" Path="C:\MuServer\eDataServer2\eDataServer2.exe" Parameters="" />
+  <Process Run="True" Delay="1000" Path="C:\MuServer\ExDB\ExDB.exe" Parameters="127.0.0.1" />
+  <Process Run="True" Delay="1000" Path="C:\muserver\ConnectServer\ConnectServer.exe" Parameters="" />
+</Processes>

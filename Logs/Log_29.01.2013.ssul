@@ -1,0 +1,945 @@
+﻿-=-=-=-=-= Begin write Logs: 29.01.2013 5:51:11 =-=-=-=-=-
+[5:51:11] Process tree has been loaded successfully.
+[5:51:11] The process 'MCS.exe' (ID: 1) is ready.
+[5:51:11] The process 'ChatServer.exe' (ID: 2) is ready.
+[5:51:11] The process 'eDataServer2.exe' (ID: 3) is ready.
+[5:51:11] The process 'eDataServer2.exe' (ID: 4) is ready.
+[5:51:11] The process 'ExDB.exe' (ID: 5) is ready.
+[5:51:11] The process 'TitanJS.exe' (ID: 6) is ready.
+[5:51:11] The process 'GameServer.exe' (ID: 7) is ready.
+[5:51:16] Processes execution has been initialized.
+[5:51:18] Process 'MCS.exe' (ID: 1) execution has been initialized.
+[5:51:21] Process 'ChatServer.exe' (ID: 2) execution has been initialized.
+[5:51:22] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[5:51:23] Process 'eDataServer2.exe' (ID: 4) execution has been initialized.
+[5:51:24] Process 'ExDB.exe' (ID: 5) execution has been initialized.
+[5:51:26] Process 'TitanJS.exe' (ID: 6) execution has been initialized.
+[5:51:29] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[5:51:48] Process 'MCS.exe' (ID: 1) execution has been terminated.
+[5:51:48] Process 'ChatServer.exe' (ID: 2) execution has been terminated.
+[5:51:48] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[5:51:48] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[5:51:48] Process 'ExDB.exe' (ID: 5) execution has been terminated.
+[5:51:48] Process 'TitanJS.exe' (ID: 6) execution has been terminated.
+[5:51:48] Process 'GameServer.exe' (ID: 7) execution has been terminated.
+[5:51:48] Processes execution has been terminated.
+[5:52:04] Processes execution has been initialized.
+[5:52:06] Process 'MCS.exe' (ID: 1) execution has been initialized.
+[5:52:08] Process 'ChatServer.exe' (ID: 2) execution has been initialized.
+[5:52:09] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[5:52:10] Process 'eDataServer2.exe' (ID: 4) execution has been initialized.
+[5:52:12] Process 'ExDB.exe' (ID: 5) execution has been initialized.
+[5:52:13] Process 'TitanJS.exe' (ID: 6) execution has been initialized.
+[5:52:17] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[5:52:56] Process 'MCS.exe' (ID: 1) execution has been terminated.
+[5:52:56] Process 'ChatServer.exe' (ID: 2) execution has been terminated.
+[5:52:56] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[5:52:56] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[5:52:56] Process 'ExDB.exe' (ID: 5) execution has been terminated.
+[5:52:56] Process 'TitanJS.exe' (ID: 6) execution has been terminated.
+[5:52:56] Process 'GameServer.exe' (ID: 7) execution has been terminated.
+[5:52:56] Processes execution has been terminated.
+[5:53:54] Processes execution has been initialized.
+[5:53:56] Process 'MCS.exe' (ID: 1) execution has been initialized.
+[5:53:59] Process 'ChatServer.exe' (ID: 2) execution has been initialized.
+[5:54:00] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[5:54:01] Process 'eDataServer2.exe' (ID: 4) execution has been initialized.
+[5:54:02] Process 'ExDB.exe' (ID: 5) execution has been initialized.
+[5:54:04] Process 'TitanJS.exe' (ID: 6) execution has been initialized.
+[5:54:07] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[6:49:26] Process 'MCS.exe' (ID: 1) execution has been terminated.
+[6:49:26] Process 'ChatServer.exe' (ID: 2) execution has been terminated.
+[6:49:26] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[6:49:26] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[6:49:26] Process 'ExDB.exe' (ID: 5) execution has been terminated.
+[6:49:26] Process 'TitanJS.exe' (ID: 6) execution has been terminated.
+[6:49:26] Process 'GameServer.exe' (ID: 7) execution has been terminated.
+[6:49:26] Processes execution has been terminated.
+[6:52:26] Processes execution has been initialized.
+[6:52:30] Process 'MCS.exe' (ID: 1) execution has been initialized.
+[6:52:33] Process 'ChatServer.exe' (ID: 2) execution has been initialized.
+[6:52:36] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[6:52:37] Process 'eDataServer2.exe' (ID: 4) execution has been initialized.
+[6:52:39] Process 'ExDB.exe' (ID: 5) execution has been initialized.
+[6:52:40] Process 'TitanJS.exe' (ID: 6) execution has been initialized.
+[6:52:47] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[20:44:12] Process 'MCS.exe' (ID: 1) execution has been terminated.
+[20:44:12] Process 'ChatServer.exe' (ID: 2) execution has been terminated.
+[20:44:12] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[20:44:12] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[20:44:12] Process 'ExDB.exe' (ID: 5) execution has been terminated.
+[20:44:12] Process 'TitanJS.exe' (ID: 6) execution has been terminated.
+[20:44:12] Process 'GameServer.exe' (ID: 7) execution has been terminated.
+[20:44:12] Processes execution has been terminated.
+[22:41:38] Processes execution has been initialized.
+[22:41:40] Process 'MCS.exe' (ID: 1) execution has been initialized.
+[22:41:43] Process 'ChatServer.exe' (ID: 2) execution has been initialized.
+[22:41:45] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[22:41:46] Process 'eDataServer2.exe' (ID: 4) execution has been initialized.
+[22:41:48] Process 'ExDB.exe' (ID: 5) execution has been initialized.
+[22:41:49] Process 'TitanJS.exe' (ID: 6) execution has been initialized.
+[22:41:57] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[1:30:04] Process 'MCS.exe' (ID: 1) execution has been terminated.
+[1:30:04] Process 'ChatServer.exe' (ID: 2) execution has been terminated.
+[1:30:04] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[1:30:04] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[1:30:04] Process 'ExDB.exe' (ID: 5) execution has been terminated.
+[1:30:04] Process 'TitanJS.exe' (ID: 6) execution has been terminated.
+[1:30:04] Process 'GameServer.exe' (ID: 7) execution has been terminated.
+[1:30:04] Processes execution has been terminated.
+[1:30:58] Processes execution has been initialized.
+[1:31:00] Process 'MCS.exe' (ID: 1) execution has been initialized.
+[1:31:03] Process 'ChatServer.exe' (ID: 2) execution has been initialized.
+[1:31:04] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[1:31:06] Process 'eDataServer2.exe' (ID: 4) execution has been initialized.
+[1:31:08] Process 'ExDB.exe' (ID: 5) execution has been initialized.
+[1:31:09] Process 'TitanJS.exe' (ID: 6) execution has been initialized.
+[1:31:15] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[1:50:45] Process 'MCS.exe' (ID: 1) execution has been terminated.
+[1:50:45] Process 'ChatServer.exe' (ID: 2) execution has been terminated.
+[1:50:45] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[1:50:45] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[1:50:45] Process 'ExDB.exe' (ID: 5) execution has been terminated.
+[1:50:45] Process 'TitanJS.exe' (ID: 6) execution has been terminated.
+[1:50:45] Process 'GameServer.exe' (ID: 7) execution has been terminated.
+[1:50:45] Processes execution has been terminated.
+[1:56:26] Processes execution has been initialized.
+[1:56:28] Process 'MCS.exe' (ID: 1) execution has been initialized.
+[1:56:30] Process 'ChatServer.exe' (ID: 2) execution has been initialized.
+[1:56:32] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[1:56:33] Process 'eDataServer2.exe' (ID: 4) execution has been initialized.
+[1:56:35] Process 'ExDB.exe' (ID: 5) execution has been initialized.
+[1:56:36] Process 'TitanJS.exe' (ID: 6) execution has been initialized.
+[1:56:42] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[1:58:54] Process 'MCS.exe' (ID: 1) execution has been terminated.
+[1:58:54] Process 'ChatServer.exe' (ID: 2) execution has been terminated.
+[1:58:54] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[1:58:54] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[1:58:54] Process 'ExDB.exe' (ID: 5) execution has been terminated.
+[1:58:54] Process 'TitanJS.exe' (ID: 6) execution has been terminated.
+[1:58:54] Process 'GameServer.exe' (ID: 7) execution has been terminated.
+[1:58:54] Processes execution has been terminated.
+[2:04:19] Processes execution has been initialized.
+[2:04:21] Process 'MCS.exe' (ID: 1) execution has been initialized.
+[2:04:24] Process 'ChatServer.exe' (ID: 2) execution has been initialized.
+[2:04:25] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[2:04:26] Process 'eDataServer2.exe' (ID: 4) execution has been initialized.
+[2:04:27] Process 'ExDB.exe' (ID: 5) execution has been initialized.
+[2:04:29] Process 'TitanJS.exe' (ID: 6) execution has been initialized.
+[2:04:33] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[2:07:28] Process 'MCS.exe' (ID: 1) execution has been terminated.
+[2:07:28] Process 'ChatServer.exe' (ID: 2) execution has been terminated.
+[2:07:28] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[2:07:28] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[2:07:28] Process 'ExDB.exe' (ID: 5) execution has been terminated.
+[2:07:28] Process 'TitanJS.exe' (ID: 6) execution has been terminated.
+[2:07:28] Process 'GameServer.exe' (ID: 7) execution has been terminated.
+[2:07:28] Processes execution has been terminated.
+[2:07:31] Processes execution has been initialized.
+[2:07:34] Process 'MCS.exe' (ID: 1) execution has been initialized.
+[2:07:37] Process 'ChatServer.exe' (ID: 2) execution has been initialized.
+[2:07:39] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[2:07:40] Process 'eDataServer2.exe' (ID: 4) execution has been initialized.
+[2:07:41] Process 'ExDB.exe' (ID: 5) execution has been initialized.
+[2:07:42] Process 'TitanJS.exe' (ID: 6) execution has been initialized.
+[2:07:47] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[2:10:25] Process 'MCS.exe' (ID: 1) execution has been terminated.
+[2:10:25] Process 'ChatServer.exe' (ID: 2) execution has been terminated.
+[2:10:25] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[2:10:25] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[2:10:25] Process 'ExDB.exe' (ID: 5) execution has been terminated.
+[2:10:25] Process 'TitanJS.exe' (ID: 6) execution has been terminated.
+[2:10:26] Process 'GameServer.exe' (ID: 7) execution has been terminated.
+[2:10:26] Processes execution has been terminated.
+[2:21:14] Processes execution has been initialized.
+[2:21:17] Process 'MCS.exe' (ID: 1) execution has been initialized.
+[2:21:19] Process 'ChatServer.exe' (ID: 2) execution has been initialized.
+[2:21:20] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[2:21:21] Process 'eDataServer2.exe' (ID: 4) execution has been initialized.
+[2:21:23] Process 'ExDB.exe' (ID: 5) execution has been initialized.
+[2:21:24] Process 'TitanJS.exe' (ID: 6) execution has been initialized.
+[2:21:29] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[2:24:57] Process 'MCS.exe' (ID: 1) execution has been terminated.
+[2:24:57] Process 'ChatServer.exe' (ID: 2) execution has been terminated.
+[2:24:57] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[2:24:57] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[2:24:57] Process 'ExDB.exe' (ID: 5) execution has been terminated.
+[2:24:57] Process 'TitanJS.exe' (ID: 6) execution has been terminated.
+[2:24:57] Process 'GameServer.exe' (ID: 7) execution has been terminated.
+[2:24:57] Processes execution has been terminated.
+[2:25:35] Processes execution has been initialized.
+[2:25:37] Process 'MCS.exe' (ID: 1) execution has been initialized.
+[2:25:39] Process 'ChatServer.exe' (ID: 2) execution has been initialized.
+[2:25:41] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[2:25:42] Process 'eDataServer2.exe' (ID: 4) execution has been initialized.
+[2:25:43] Process 'ExDB.exe' (ID: 5) execution has been initialized.
+[2:25:45] Process 'TitanJS.exe' (ID: 6) execution has been initialized.
+[2:25:54] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[2:29:27] Process 'MCS.exe' (ID: 1) execution has been terminated.
+[2:29:27] Process 'ChatServer.exe' (ID: 2) execution has been terminated.
+[2:29:27] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[2:29:27] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[2:29:27] Process 'ExDB.exe' (ID: 5) execution has been terminated.
+[2:29:27] Process 'TitanJS.exe' (ID: 6) execution has been terminated.
+[2:29:27] Process 'GameServer.exe' (ID: 7) execution has been terminated.
+[2:29:27] Processes execution has been terminated.
+[2:31:22] Processes execution has been initialized.
+[2:31:25] Process 'MCS.exe' (ID: 1) execution has been initialized.
+[2:31:27] Process 'ChatServer.exe' (ID: 2) execution has been initialized.
+[2:31:28] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[2:31:30] Process 'eDataServer2.exe' (ID: 4) execution has been initialized.
+[2:31:31] Process 'ExDB.exe' (ID: 5) execution has been initialized.
+[2:31:32] Process 'TitanJS.exe' (ID: 6) execution has been initialized.
+[2:31:39] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[2:31:43] Process 'GameServer.exe' (ID: 7) execution has been terminated by user.
+[2:31:46] Processes execution has been initialized.
+[2:31:50] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[2:33:42] Process 'MCS.exe' (ID: 1) execution has been terminated.
+[2:33:42] Process 'ChatServer.exe' (ID: 2) execution has been terminated.
+[2:33:42] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[2:33:42] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[2:33:42] Process 'ExDB.exe' (ID: 5) execution has been terminated.
+[2:33:42] Process 'TitanJS.exe' (ID: 6) execution has been terminated.
+[2:33:42] Process 'GameServer.exe' (ID: 7) execution has been terminated.
+[2:33:42] Processes execution has been terminated.
+[2:33:43] Processes execution has been initialized.
+[2:33:44] Process 'MCS.exe' (ID: 1) execution has been terminated.
+[2:33:44] Processes execution has been terminated.
+[2:35:26] Processes execution has been initialized.
+[2:35:28] Process 'MCS.exe' (ID: 1) execution has been initialized.
+[2:35:30] Process 'ChatServer.exe' (ID: 2) execution has been initialized.
+[2:35:32] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[2:35:33] Process 'eDataServer2.exe' (ID: 4) execution has been initialized.
+[2:35:34] Process 'ExDB.exe' (ID: 5) execution has been initialized.
+[2:35:35] Process 'TitanJS.exe' (ID: 6) execution has been initialized.
+[2:35:41] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[2:45:48] Process 'MCS.exe' (ID: 1) execution has been terminated.
+[2:45:48] Process 'ChatServer.exe' (ID: 2) execution has been terminated.
+[2:45:48] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[2:45:48] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[2:45:48] Process 'ExDB.exe' (ID: 5) execution has been terminated.
+[2:45:48] Process 'TitanJS.exe' (ID: 6) execution has been terminated.
+[2:45:48] Process 'GameServer.exe' (ID: 7) execution has been terminated.
+[2:45:48] Processes execution has been terminated.
+[3:01:44] Processes execution has been initialized.
+[3:01:46] Process 'MCS.exe' (ID: 1) execution has been initialized.
+[3:01:49] Process 'ChatServer.exe' (ID: 2) execution has been initialized.
+[3:01:50] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[3:01:52] Process 'eDataServer2.exe' (ID: 4) execution has been initialized.
+[3:01:53] Process 'ExDB.exe' (ID: 5) execution has been initialized.
+[3:01:55] Process 'TitanJS.exe' (ID: 6) execution has been initialized.
+[3:02:01] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[3:05:57] Process 'MCS.exe' (ID: 1) execution has been terminated.
+[3:05:57] Process 'ChatServer.exe' (ID: 2) execution has been terminated.
+[3:05:57] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[3:05:57] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[3:05:57] Process 'ExDB.exe' (ID: 5) execution has been terminated.
+[3:05:57] Process 'TitanJS.exe' (ID: 6) execution has been terminated.
+[3:05:57] Process 'GameServer.exe' (ID: 7) execution has been terminated.
+[3:05:57] Processes execution has been terminated.
+[3:06:19] Processes execution has been initialized.
+[3:06:22] Process 'MCS.exe' (ID: 1) execution has been initialized.
+[3:06:24] Process 'ChatServer.exe' (ID: 2) execution has been initialized.
+[3:06:26] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[3:06:27] Process 'eDataServer2.exe' (ID: 4) execution has been initialized.
+[3:06:28] Process 'ExDB.exe' (ID: 5) execution has been initialized.
+[3:06:29] Process 'TitanJS.exe' (ID: 6) execution has been initialized.
+[3:06:36] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[3:09:50] Process 'MCS.exe' (ID: 1) execution has been terminated.
+[3:09:50] Process 'ChatServer.exe' (ID: 2) execution has been terminated.
+[3:09:50] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[3:09:51] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[3:09:51] Process 'ExDB.exe' (ID: 5) execution has been terminated.
+[3:09:51] Process 'TitanJS.exe' (ID: 6) execution has been terminated.
+[3:09:51] Process 'GameServer.exe' (ID: 7) execution has been terminated.
+[3:09:51] Processes execution has been terminated.
+[3:10:01] Processes execution has been initialized.
+[3:10:04] Process 'MCS.exe' (ID: 1) execution has been initialized.
+[3:10:06] Process 'ChatServer.exe' (ID: 2) execution has been initialized.
+[3:10:07] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[3:10:08] Process 'eDataServer2.exe' (ID: 4) execution has been initialized.
+[3:10:10] Process 'ExDB.exe' (ID: 5) execution has been initialized.
+[3:10:11] Process 'TitanJS.exe' (ID: 6) execution has been initialized.
+[3:10:17] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[3:18:18] Process 'MCS.exe' (ID: 1) execution has been terminated.
+[3:18:18] Process 'ChatServer.exe' (ID: 2) execution has been terminated.
+[3:18:18] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[3:18:18] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[3:18:18] Process 'ExDB.exe' (ID: 5) execution has been terminated.
+[3:18:18] Process 'TitanJS.exe' (ID: 6) execution has been terminated.
+[3:18:18] Process 'GameServer.exe' (ID: 7) execution has been terminated.
+[3:18:18] Processes execution has been terminated.
+[5:34:43] Processes execution has been initialized.
+[5:34:46] Process 'MCS.exe' (ID: 1) execution has been initialized.
+[5:34:49] Process 'ChatServer.exe' (ID: 2) execution has been initialized.
+[5:34:51] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[5:34:53] Process 'eDataServer2.exe' (ID: 4) execution has been initialized.
+[5:34:55] Process 'ExDB.exe' (ID: 5) execution has been initialized.
+[5:34:56] Process 'TitanJS.exe' (ID: 6) execution has been initialized.
+[5:35:36] Process 'GameServer.exe' (ID: 7) is not active.
+[5:36:21] Process 'MCS.exe' (ID: 1) execution has been terminated.
+[5:36:21] Process 'ChatServer.exe' (ID: 2) execution has been terminated.
+[5:36:21] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[5:36:21] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[5:36:21] Process 'ExDB.exe' (ID: 5) execution has been terminated.
+[5:36:21] Process 'TitanJS.exe' (ID: 6) execution has been terminated.
+[5:36:22] Processes execution has been terminated.
+[5:37:43] Processes execution has been initialized.
+[5:37:45] Process 'MCS.exe' (ID: 1) execution has been initialized.
+[5:37:48] Process 'ChatServer.exe' (ID: 2) execution has been initialized.
+[5:37:50] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[5:37:51] Process 'eDataServer2.exe' (ID: 4) execution has been initialized.
+[5:37:53] Process 'ExDB.exe' (ID: 5) execution has been initialized.
+[5:37:54] Process 'TitanJS.exe' (ID: 6) execution has been initialized.
+[5:38:02] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[5:41:30] Process 'MCS.exe' (ID: 1) execution has been terminated.
+[5:41:30] Process 'ChatServer.exe' (ID: 2) execution has been terminated.
+[5:41:30] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[5:41:30] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[5:41:30] Process 'ExDB.exe' (ID: 5) execution has been terminated.
+[5:41:30] Process 'TitanJS.exe' (ID: 6) execution has been terminated.
+[5:41:30] Process 'GameServer.exe' (ID: 7) execution has been terminated.
+[5:41:30] Processes execution has been terminated.
+[5:41:34] Processes execution has been initialized.
+[5:41:36] Process 'MCS.exe' (ID: 1) execution has been initialized.
+[5:41:38] Process 'ChatServer.exe' (ID: 2) execution has been initialized.
+[5:41:39] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[5:41:41] Process 'eDataServer2.exe' (ID: 4) execution has been initialized.
+[5:41:42] Process 'ExDB.exe' (ID: 5) execution has been initialized.
+[5:41:43] Process 'TitanJS.exe' (ID: 6) execution has been initialized.
+[5:41:48] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[5:45:02] Process 'MCS.exe' (ID: 1) execution has been terminated.
+[5:45:02] Process 'ChatServer.exe' (ID: 2) execution has been terminated.
+[5:45:02] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[5:45:02] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[5:45:02] Process 'ExDB.exe' (ID: 5) execution has been terminated.
+[5:45:02] Process 'TitanJS.exe' (ID: 6) execution has been terminated.
+[5:45:02] Process 'GameServer.exe' (ID: 7) execution has been terminated.
+[5:45:02] Processes execution has been terminated.
+[5:45:44] Processes execution has been initialized.
+[5:45:46] Process 'MCS.exe' (ID: 1) execution has been initialized.
+[5:45:49] Process 'ChatServer.exe' (ID: 2) execution has been initialized.
+[5:45:50] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[5:45:51] Process 'eDataServer2.exe' (ID: 4) execution has been initialized.
+[5:45:52] Process 'ExDB.exe' (ID: 5) execution has been initialized.
+[5:45:54] Process 'TitanJS.exe' (ID: 6) execution has been initialized.
+[5:45:59] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[5:48:47] Process 'MCS.exe' (ID: 1) execution has been terminated.
+[5:48:47] Process 'ChatServer.exe' (ID: 2) execution has been terminated.
+[5:48:47] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[5:48:47] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[5:48:47] Process 'ExDB.exe' (ID: 5) execution has been terminated.
+[5:48:47] Process 'TitanJS.exe' (ID: 6) execution has been terminated.
+[5:48:47] Process 'GameServer.exe' (ID: 7) execution has been terminated.
+[5:48:47] Processes execution has been terminated.
+[6:00:22] Processes execution has been initialized.
+[6:00:24] Process 'MCS.exe' (ID: 1) execution has been initialized.
+[6:00:27] Process 'ChatServer.exe' (ID: 2) execution has been initialized.
+[6:00:28] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[6:00:29] Process 'eDataServer2.exe' (ID: 4) execution has been initialized.
+[6:00:30] Process 'ExDB.exe' (ID: 5) execution has been initialized.
+[6:00:32] Process 'TitanJS.exe' (ID: 6) execution has been initialized.
+[6:00:39] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[6:32:45] Process 'GameServer.exe' (ID: 7) execution has been terminated by user.
+[6:32:46] Processes execution has been initialized.
+[6:32:50] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[6:39:24] Process 'MCS.exe' (ID: 1) execution has been terminated.
+[6:39:24] Process 'ChatServer.exe' (ID: 2) execution has been terminated.
+[6:39:24] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[6:39:24] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[6:39:24] Process 'ExDB.exe' (ID: 5) execution has been terminated.
+[6:39:24] Process 'TitanJS.exe' (ID: 6) execution has been terminated.
+[6:39:24] Process 'GameServer.exe' (ID: 7) execution has been terminated.
+[6:39:24] Processes execution has been terminated.
+[8:59:27] Processes execution has been initialized.
+[8:59:29] Process 'MCS.exe' (ID: 1) execution has been initialized.
+[8:59:32] Process 'ChatServer.exe' (ID: 2) execution has been initialized.
+[8:59:34] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[8:59:35] Process 'eDataServer2.exe' (ID: 4) execution has been initialized.
+[8:59:37] Process 'ExDB.exe' (ID: 5) execution has been initialized.
+[8:59:38] Process 'TitanJS.exe' (ID: 6) execution has been initialized.
+[8:59:44] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[19:58:04] Process 'GameServer.exe' (ID: 7) execution has been terminated by user.
+[19:58:05] Processes execution has been initialized.
+[19:58:11] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[19:58:58] Process 'GameServer.exe' (ID: 7) execution has been terminated by user.
+[19:58:59] Processes execution has been initialized.
+[19:59:03] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[21:16:12] Process 'MCS.exe' (ID: 1) execution has been terminated.
+[21:16:12] Process 'ChatServer.exe' (ID: 2) execution has been terminated.
+[21:16:12] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[21:16:12] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[21:16:12] Process 'ExDB.exe' (ID: 5) execution has been terminated.
+[21:16:12] Process 'TitanJS.exe' (ID: 6) execution has been terminated.
+[21:16:12] Process 'GameServer.exe' (ID: 7) execution has been terminated.
+[21:16:12] Processes execution has been terminated.
+[21:49:47] Processes execution has been initialized.
+[21:49:49] Process 'MCS.exe' (ID: 1) execution has been initialized.
+[21:49:52] Process 'ChatServer.exe' (ID: 2) execution has been initialized.
+[21:49:53] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[21:49:55] Process 'eDataServer2.exe' (ID: 4) execution has been initialized.
+[21:49:56] Process 'ExDB.exe' (ID: 5) execution has been initialized.
+[21:49:57] Process 'TitanJS.exe' (ID: 6) execution has been initialized.
+[21:50:03] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[5:41:34] Process 'MCS.exe' (ID: 1) execution has been terminated.
+[5:41:34] Process 'ChatServer.exe' (ID: 2) execution has been terminated.
+[5:41:34] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[5:41:34] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[5:41:34] Process 'ExDB.exe' (ID: 5) execution has been terminated.
+[5:41:34] Process 'TitanJS.exe' (ID: 6) execution has been terminated.
+[5:41:34] Process 'GameServer.exe' (ID: 7) execution has been terminated.
+[5:41:34] Processes execution has been terminated.
+[5:43:12] Processes execution has been initialized.
+[5:43:16] Process 'MCS.exe' (ID: 1) execution has been initialized.
+[5:43:19] Process 'ChatServer.exe' (ID: 2) execution has been initialized.
+[5:43:21] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[5:43:23] Process 'eDataServer2.exe' (ID: 4) execution has been initialized.
+[5:43:26] Process 'ExDB.exe' (ID: 5) execution has been initialized.
+[5:43:28] Process 'TitanJS.exe' (ID: 6) execution has been initialized.
+[5:43:38] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[5:47:51] Process 'MCS.exe' (ID: 1) execution has been terminated.
+[5:47:51] Process 'ChatServer.exe' (ID: 2) execution has been terminated.
+[5:47:51] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[5:47:51] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[5:47:51] Process 'ExDB.exe' (ID: 5) execution has been terminated.
+[5:47:51] Process 'TitanJS.exe' (ID: 6) execution has been terminated.
+[5:47:51] Process 'GameServer.exe' (ID: 7) execution has been terminated.
+[5:47:51] Processes execution has been terminated.
+[5:48:40] Processes execution has been initialized.
+[5:48:43] Process 'MCS.exe' (ID: 1) execution has been initialized.
+[5:48:45] Process 'ChatServer.exe' (ID: 2) execution has been initialized.
+[5:48:46] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[5:48:47] Process 'eDataServer2.exe' (ID: 4) execution has been initialized.
+[5:48:49] Process 'ExDB.exe' (ID: 5) execution has been initialized.
+[5:48:50] Process 'TitanJS.exe' (ID: 6) execution has been initialized.
+[5:48:58] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[5:56:57] Process 'MCS.exe' (ID: 1) execution has been terminated.
+[5:56:57] Process 'ChatServer.exe' (ID: 2) execution has been terminated.
+[5:56:57] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[5:56:57] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[5:56:57] Process 'ExDB.exe' (ID: 5) execution has been terminated.
+[5:56:57] Process 'TitanJS.exe' (ID: 6) execution has been terminated.
+[5:56:57] Process 'GameServer.exe' (ID: 7) execution has been terminated.
+[5:56:57] Processes execution has been terminated.
+[5:57:01] Processes execution has been initialized.
+[5:57:04] Process 'MCS.exe' (ID: 1) execution has been initialized.
+[5:57:06] Process 'ChatServer.exe' (ID: 2) execution has been initialized.
+[5:57:07] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[5:57:09] Process 'eDataServer2.exe' (ID: 4) execution has been initialized.
+[5:57:10] Process 'ExDB.exe' (ID: 5) execution has been initialized.
+[5:57:11] Process 'TitanJS.exe' (ID: 6) execution has been initialized.
+[5:57:17] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[6:01:22] Process 'MCS.exe' (ID: 1) execution has been terminated.
+[6:01:22] Process 'ChatServer.exe' (ID: 2) execution has been terminated.
+[6:01:22] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[6:01:22] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[6:01:22] Process 'ExDB.exe' (ID: 5) execution has been terminated.
+[6:01:22] Process 'TitanJS.exe' (ID: 6) execution has been terminated.
+[6:01:22] Process 'GameServer.exe' (ID: 7) execution has been terminated.
+[6:01:22] Processes execution has been terminated.
+[6:07:53] Processes execution has been initialized.
+[6:07:55] Process 'MCS.exe' (ID: 1) execution has been initialized.
+[6:07:58] Process 'ChatServer.exe' (ID: 2) execution has been initialized.
+[6:07:59] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[6:08:01] Process 'eDataServer2.exe' (ID: 4) execution has been initialized.
+[6:08:03] Process 'ExDB.exe' (ID: 5) execution has been initialized.
+[6:08:04] Process 'TitanJS.exe' (ID: 6) execution has been initialized.
+[6:08:10] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[6:44:14] Process 'GameServer.exe' (ID: 7) execution has been terminated by user.
+[6:44:18] Processes execution has been initialized.
+[6:44:24] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[7:02:12] Process 'GameServer.exe' (ID: 7) execution has been terminated by user.
+[7:02:15] Processes execution has been initialized.
+[7:02:22] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[7:08:02] Process 'MCS.exe' (ID: 1) execution has been terminated.
+[7:08:02] Process 'ChatServer.exe' (ID: 2) execution has been terminated.
+[7:08:02] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[7:08:02] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[7:08:02] Process 'ExDB.exe' (ID: 5) execution has been terminated.
+[7:08:02] Process 'TitanJS.exe' (ID: 6) execution has been terminated.
+[7:08:02] Process 'GameServer.exe' (ID: 7) execution has been terminated.
+[7:08:02] Processes execution has been terminated.
+[7:08:51] Processes execution has been initialized.
+[7:08:54] Process 'MCS.exe' (ID: 1) execution has been initialized.
+[7:08:57] Process 'ChatServer.exe' (ID: 2) execution has been initialized.
+[7:08:58] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[7:08:59] Process 'eDataServer2.exe' (ID: 4) execution has been initialized.
+[7:09:01] Process 'ExDB.exe' (ID: 5) execution has been initialized.
+[7:09:03] Process 'TitanJS.exe' (ID: 6) execution has been initialized.
+[7:09:10] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[7:23:39] Process 'MCS.exe' (ID: 1) execution has been terminated.
+[7:23:39] Process 'ChatServer.exe' (ID: 2) execution has been terminated.
+[7:23:39] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[7:23:39] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[7:23:39] Process 'ExDB.exe' (ID: 5) execution has been terminated.
+[7:23:39] Process 'TitanJS.exe' (ID: 6) execution has been terminated.
+[7:23:39] Process 'GameServer.exe' (ID: 7) execution has been terminated.
+[7:23:39] Processes execution has been terminated.
+[7:42:11] Processes execution has been initialized.
+[7:42:13] Process 'MCS.exe' (ID: 1) execution has been initialized.
+[7:42:16] Process 'ChatServer.exe' (ID: 2) execution has been initialized.
+[7:42:17] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[7:42:18] Process 'eDataServer2.exe' (ID: 4) execution has been initialized.
+[7:42:20] Process 'ExDB.exe' (ID: 5) execution has been initialized.
+[7:42:21] Process 'TitanJS.exe' (ID: 6) execution has been initialized.
+[7:42:27] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[7:46:36] Process 'GameServer.exe' (ID: 7) execution has been terminated by user.
+[7:47:01] Processes execution has been initialized.
+[7:47:07] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[8:21:41] Process 'MCS.exe' (ID: 1) execution has been terminated.
+[8:21:41] Process 'ChatServer.exe' (ID: 2) execution has been terminated.
+[8:21:41] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[8:21:41] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[8:21:41] Process 'ExDB.exe' (ID: 5) execution has been terminated.
+[8:21:41] Process 'TitanJS.exe' (ID: 6) execution has been terminated.
+[8:21:42] Process 'GameServer.exe' (ID: 7) execution has been terminated.
+[8:21:42] Processes execution has been terminated.
+[8:43:57] Processes execution has been initialized.
+[8:43:59] Process 'MCS.exe' (ID: 1) execution has been initialized.
+[8:44:02] Process 'ChatServer.exe' (ID: 2) execution has been initialized.
+[8:44:03] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[8:44:04] Process 'eDataServer2.exe' (ID: 4) execution has been initialized.
+[8:44:06] Process 'ExDB.exe' (ID: 5) execution has been initialized.
+[8:44:07] Process 'TitanJS.exe' (ID: 6) execution has been initialized.
+[8:44:13] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[9:09:25] Process 'GameServer.exe' (ID: 7) execution has been terminated by user.
+[9:09:27] Processes execution has been initialized.
+[9:09:32] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[9:15:28] Process 'GameServer.exe' (ID: 7) execution has been terminated by user.
+[9:15:34] Processes execution has been initialized.
+[9:15:39] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[9:18:50] Process 'GameServer.exe' (ID: 7) execution has been terminated by user.
+[9:19:05] Processes execution has been initialized.
+[9:19:11] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[9:23:54] Process 'GameServer.exe' (ID: 7) execution has been terminated by user.
+[9:24:11] Processes execution has been initialized.
+[9:24:17] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[9:30:36] Process 'GameServer.exe' (ID: 7) execution has been terminated by user.
+[9:30:39] Processes execution has been initialized.
+[9:30:44] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[9:35:04] Process 'GameServer.exe' (ID: 7) execution has been terminated by user.
+[9:35:08] Processes execution has been initialized.
+[9:35:18] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[9:47:59] Process 'GameServer.exe' (ID: 7) execution has been terminated by user.
+[9:48:04] Processes execution has been initialized.
+[9:48:11] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[10:09:58] Process 'MCS.exe' (ID: 1) execution has been terminated.
+[10:09:58] Process 'ChatServer.exe' (ID: 2) execution has been terminated.
+[10:09:58] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[10:09:58] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[10:09:58] Process 'ExDB.exe' (ID: 5) execution has been terminated.
+[10:09:58] Process 'TitanJS.exe' (ID: 6) execution has been terminated.
+[10:09:58] Process 'GameServer.exe' (ID: 7) execution has been terminated.
+[10:09:58] Processes execution has been terminated.
+[16:58:58] Processes execution has been initialized.
+[16:59:02] Process 'MCS.exe' (ID: 1) execution has been initialized.
+[16:59:11] Process 'ChatServer.exe' (ID: 2) execution has been initialized.
+[16:59:16] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[16:59:20] Process 'eDataServer2.exe' (ID: 4) execution has been initialized.
+[16:59:24] Process 'ExDB.exe' (ID: 5) execution has been initialized.
+[16:59:26] Process 'TitanJS.exe' (ID: 6) execution has been initialized.
+[16:59:35] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[17:06:19] Process 'MCS.exe' (ID: 1) execution has been terminated.
+[17:06:19] Process 'ChatServer.exe' (ID: 2) execution has been terminated.
+[17:06:19] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[17:06:19] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[17:06:19] Process 'ExDB.exe' (ID: 5) execution has been terminated.
+[17:06:19] Process 'TitanJS.exe' (ID: 6) execution has been terminated.
+[17:06:19] Process 'GameServer.exe' (ID: 7) execution has been terminated.
+[17:06:19] Processes execution has been terminated.
+[18:02:05] Processes execution has been initialized.
+[18:02:05] Processes execution has been terminated.
+[18:02:13] Processes execution has been initialized.
+[18:02:15] Process 'MCS.exe' (ID: 1) execution has been initialized.
+[18:02:16] Process 'MCS.exe' (ID: 1) execution has been terminated.
+[18:02:16] Process 'ChatServer.exe' (ID: 2) execution has been terminated.
+[18:02:16] Processes execution has been terminated.
+[18:02:21] Processes execution has been initialized.
+[18:02:23] Process 'MCS.exe' (ID: 1) execution has been initialized.
+[18:02:25] Process 'ChatServer.exe' (ID: 2) execution has been initialized.
+[18:02:27] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[18:02:28] Process 'eDataServer2.exe' (ID: 4) execution has been initialized.
+[18:02:30] Process 'ExDB.exe' (ID: 5) execution has been initialized.
+[18:02:31] Process 'TitanJS.exe' (ID: 6) execution has been initialized.
+[18:02:40] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[18:16:47] Process 'MCS.exe' (ID: 1) execution has been terminated.
+[18:16:47] Process 'ChatServer.exe' (ID: 2) execution has been terminated.
+[18:16:47] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[18:16:47] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[18:16:47] Process 'ExDB.exe' (ID: 5) execution has been terminated.
+[18:16:47] Process 'TitanJS.exe' (ID: 6) execution has been terminated.
+[18:16:47] Process 'GameServer.exe' (ID: 7) execution has been terminated.
+[18:16:47] Processes execution has been terminated.
+[19:42:17] Processes execution has been initialized.
+[19:42:19] Process 'MCS.exe' (ID: 1) execution has been initialized.
+[19:42:21] Process 'ChatServer.exe' (ID: 2) execution has been initialized.
+[19:42:23] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[19:42:25] Process 'eDataServer2.exe' (ID: 4) execution has been initialized.
+[19:42:26] Process 'ExDB.exe' (ID: 5) execution has been initialized.
+[19:42:28] Process 'TitanJS.exe' (ID: 6) execution has been initialized.
+[19:42:29] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[19:42:36] Process 'GameServer.exe' (ID: 7) execution has been terminated by user.
+[19:42:41] Process 'GameServer.exe' (ID: 7) execution has been initialized by user.
+[19:44:00] Process 'GameServer.exe' (ID: 7) execution has been terminated by user.
+[19:45:08] Processes execution has been initialized.
+[19:45:09] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[19:45:12] Process 'MCS.exe' (ID: 1) execution has been terminated.
+[19:45:12] Process 'ChatServer.exe' (ID: 2) execution has been terminated.
+[19:45:12] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[19:45:12] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[19:45:12] Process 'ExDB.exe' (ID: 5) execution has been terminated.
+[19:45:12] Process 'TitanJS.exe' (ID: 6) execution has been terminated.
+[19:45:12] Process 'GameServer.exe' (ID: 7) execution has been terminated.
+[19:45:12] Processes execution has been terminated.
+[19:45:44] Processes execution has been initialized.
+[19:45:46] Process 'MCS.exe' (ID: 1) execution has been initialized.
+[19:45:49] Process 'ChatServer.exe' (ID: 2) execution has been initialized.
+[19:45:50] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[19:45:51] Process 'eDataServer2.exe' (ID: 4) execution has been initialized.
+[19:45:52] Process 'ExDB.exe' (ID: 5) execution has been initialized.
+[19:45:53] Process 'TitanJS.exe' (ID: 6) execution has been initialized.
+[19:45:55] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[19:46:49] Process 'GameServer.exe' (ID: 7) execution has been terminated by user.
+[19:46:50] Processes execution has been initialized.
+[19:46:50] Process 'MCS.exe' (ID: 1) execution has been terminated.
+[19:46:50] Process 'ChatServer.exe' (ID: 2) execution has been terminated.
+[19:46:50] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[19:46:50] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[19:46:50] Process 'ExDB.exe' (ID: 5) execution has been terminated.
+[19:46:50] Process 'TitanJS.exe' (ID: 6) execution has been terminated.
+[19:46:50] Process 'GameServer.exe' (ID: 7) execution has been terminated.
+[19:46:50] Processes execution has been terminated.
+[19:46:52] Processes execution has been initialized.
+[19:46:54] Process 'MCS.exe' (ID: 1) execution has been initialized.
+[19:46:56] Process 'ChatServer.exe' (ID: 2) execution has been initialized.
+[19:46:57] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[19:46:58] Process 'eDataServer2.exe' (ID: 4) execution has been initialized.
+[19:47:00] Process 'ExDB.exe' (ID: 5) execution has been initialized.
+[19:47:01] Process 'TitanJS.exe' (ID: 6) execution has been initialized.
+[19:47:02] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[19:47:10] Process 'GameServer.exe' (ID: 7) execution has been terminated by user.
+[19:47:11] Processes execution has been initialized.
+[19:47:11] Process 'MCS.exe' (ID: 1) execution has been terminated.
+[19:47:11] Process 'ChatServer.exe' (ID: 2) execution has been terminated.
+[19:47:11] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[19:47:12] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[19:47:12] Process 'ExDB.exe' (ID: 5) execution has been terminated.
+[19:47:12] Process 'TitanJS.exe' (ID: 6) execution has been terminated.
+[19:47:12] Process 'GameServer.exe' (ID: 7) execution has been terminated.
+[19:47:12] Processes execution has been terminated.
+[19:47:46] Processes execution has been initialized.
+[19:47:48] Process 'MCS.exe' (ID: 1) execution has been initialized.
+[19:47:51] Process 'ChatServer.exe' (ID: 2) execution has been initialized.
+[19:47:52] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[19:47:53] Process 'eDataServer2.exe' (ID: 4) execution has been initialized.
+[19:47:54] Process 'ExDB.exe' (ID: 5) execution has been initialized.
+[19:47:56] Process 'TitanJS.exe' (ID: 6) execution has been initialized.
+[19:48:00] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[19:48:23] Process 'GameServer.exe' (ID: 7) is not active.
+[19:48:25] Process 'MCS.exe' (ID: 1) execution has been terminated.
+[19:48:25] Process 'ChatServer.exe' (ID: 2) execution has been terminated.
+[19:48:25] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[19:48:25] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[19:48:25] Process 'ExDB.exe' (ID: 5) execution has been terminated.
+[19:48:25] Process 'TitanJS.exe' (ID: 6) execution has been terminated.
+[19:48:25] Processes execution has been terminated.
+[19:48:25] Processes execution has been initialized.
+[19:48:27] Process 'MCS.exe' (ID: 1) execution has been initialized.
+[19:48:30] Process 'ChatServer.exe' (ID: 2) execution has been initialized.
+[19:48:31] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[19:48:32] Process 'eDataServer2.exe' (ID: 4) execution has been initialized.
+[19:48:33] Process 'ExDB.exe' (ID: 5) execution has been initialized.
+[19:48:35] Process 'TitanJS.exe' (ID: 6) execution has been initialized.
+[19:48:36] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[19:49:22] Process 'MCS.exe' (ID: 1) execution has been terminated.
+[19:49:22] Process 'ChatServer.exe' (ID: 2) execution has been terminated.
+[19:49:22] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[19:49:22] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[19:49:22] Process 'ExDB.exe' (ID: 5) execution has been terminated.
+[19:49:22] Process 'TitanJS.exe' (ID: 6) execution has been terminated.
+[19:49:22] Process 'GameServer.exe' (ID: 7) execution has been terminated.
+[19:49:22] Processes execution has been terminated.
+[19:49:22] Processes execution has been initialized.
+[19:49:24] Process 'MCS.exe' (ID: 1) execution has been initialized.
+[19:49:26] Process 'ChatServer.exe' (ID: 2) execution has been initialized.
+[19:49:28] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[19:49:29] Process 'MCS.exe' (ID: 1) execution has been terminated.
+[19:49:29] Process 'ChatServer.exe' (ID: 2) execution has been terminated.
+[19:49:29] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[19:49:29] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[19:49:29] Processes execution has been terminated.
+[19:52:03] Processes execution has been initialized.
+[19:52:05] Process 'MCS.exe' (ID: 1) execution has been initialized.
+[19:52:08] Process 'ChatServer.exe' (ID: 2) execution has been initialized.
+[19:52:09] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[19:52:10] Process 'eDataServer2.exe' (ID: 4) execution has been initialized.
+[19:52:11] Process 'ExDB.exe' (ID: 5) execution has been initialized.
+[19:52:12] Process 'TitanJS.exe' (ID: 6) execution has been initialized.
+[19:52:16] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[20:04:05] Process 'GameServer.exe' (ID: 7) is not active.
+[20:04:12] Process 'GameServer.exe' (ID: 7) execution has been initialized by user.
+[20:11:16] Process 'GameServer.exe' (ID: 7) execution has been terminated by user.
+[20:11:22] Processes execution has been initialized.
+[20:11:22] Process 'MCS.exe' (ID: 1) execution has been terminated.
+[20:11:22] Process 'ChatServer.exe' (ID: 2) execution has been terminated.
+[20:11:22] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[20:11:22] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[20:11:22] Process 'ExDB.exe' (ID: 5) execution has been terminated.
+[20:11:22] Process 'TitanJS.exe' (ID: 6) execution has been terminated.
+[20:11:22] Process 'GameServer.exe' (ID: 7) execution has been terminated.
+[20:11:22] Processes execution has been terminated.
+[20:11:56] Processes execution has been initialized.
+[20:11:58] Process 'MCS.exe' (ID: 1) execution has been initialized.
+[20:12:00] Process 'ChatServer.exe' (ID: 2) execution has been initialized.
+[20:12:02] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[20:12:03] Process 'eDataServer2.exe' (ID: 4) execution has been initialized.
+[20:12:04] Process 'ExDB.exe' (ID: 5) execution has been initialized.
+[20:12:06] Process 'TitanJS.exe' (ID: 6) execution has been initialized.
+[20:12:09] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[20:44:26] Process 'MCS.exe' (ID: 1) execution has been terminated.
+[20:44:26] Process 'ChatServer.exe' (ID: 2) execution has been terminated.
+[20:44:26] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[20:44:26] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[20:44:27] Process 'ExDB.exe' (ID: 5) execution has been terminated.
+[20:44:27] Process 'TitanJS.exe' (ID: 6) execution has been terminated.
+[20:44:27] Process 'GameServer.exe' (ID: 7) execution has been terminated.
+[20:44:27] Processes execution has been terminated.
+[20:46:34] Processes execution has been initialized.
+[20:46:37] Process 'MCS.exe' (ID: 1) execution has been initialized.
+[20:46:39] Process 'ChatServer.exe' (ID: 2) execution has been initialized.
+[20:46:40] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[20:46:42] Process 'eDataServer2.exe' (ID: 4) execution has been initialized.
+[20:46:43] Process 'ExDB.exe' (ID: 5) execution has been initialized.
+[20:46:44] Process 'TitanJS.exe' (ID: 6) execution has been initialized.
+[20:46:53] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[20:59:07] Process 'MCS.exe' (ID: 1) execution has been terminated.
+[20:59:07] Process 'ChatServer.exe' (ID: 2) execution has been terminated.
+[20:59:07] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[20:59:07] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[20:59:07] Process 'ExDB.exe' (ID: 5) execution has been terminated.
+[20:59:07] Process 'TitanJS.exe' (ID: 6) execution has been terminated.
+[20:59:07] Process 'GameServer.exe' (ID: 7) execution has been terminated.
+[20:59:08] Processes execution has been terminated.
+[21:10:47] Processes execution has been initialized.
+[21:10:47] Processes execution has been terminated.
+[21:10:48] Processes execution has been initialized.
+[21:10:50] Process 'MCS.exe' (ID: 1) execution has been initialized.
+[21:10:53] Process 'ChatServer.exe' (ID: 2) execution has been initialized.
+[21:10:54] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[21:10:55] Process 'eDataServer2.exe' (ID: 4) execution has been initialized.
+[21:10:56] Process 'MCS.exe' (ID: 1) execution has been terminated.
+[21:10:56] Process 'ChatServer.exe' (ID: 2) execution has been terminated.
+[21:10:56] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[21:10:56] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[21:10:56] Process 'ExDB.exe' (ID: 5) execution has been terminated.
+[21:10:56] Processes execution has been terminated.
+[21:11:02] Processes execution has been initialized.
+[21:11:04] Process 'MCS.exe' (ID: 1) execution has been initialized.
+[21:11:06] Process 'ChatServer.exe' (ID: 2) execution has been initialized.
+[21:11:07] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[21:11:09] Process 'eDataServer2.exe' (ID: 4) execution has been initialized.
+[21:11:10] Process 'ExDB.exe' (ID: 5) execution has been initialized.
+[21:11:11] Process 'TitanJS.exe' (ID: 6) execution has been initialized.
+[21:11:16] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[21:30:39] Process 'MCS.exe' (ID: 1) execution has been terminated.
+[21:30:39] Process 'ChatServer.exe' (ID: 2) execution has been terminated.
+[21:30:39] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[21:30:39] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[21:30:39] Process 'ExDB.exe' (ID: 5) execution has been terminated.
+[21:30:39] Process 'TitanJS.exe' (ID: 6) execution has been terminated.
+[21:30:39] Process 'GameServer.exe' (ID: 7) execution has been terminated.
+[21:30:39] Processes execution has been terminated.
+[21:34:12] Processes execution has been initialized.
+[21:34:14] Process 'MCS.exe' (ID: 1) execution has been initialized.
+[21:34:16] Process 'ChatServer.exe' (ID: 2) execution has been initialized.
+[21:34:17] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[21:34:19] Process 'eDataServer2.exe' (ID: 4) execution has been initialized.
+[21:34:20] Process 'ExDB.exe' (ID: 5) execution has been initialized.
+[21:34:22] Process 'TitanJS.exe' (ID: 6) execution has been initialized.
+[21:34:29] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[21:48:38] Process 'MCS.exe' (ID: 1) execution has been terminated.
+[21:48:38] Process 'ChatServer.exe' (ID: 2) execution has been terminated.
+[21:48:38] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[21:48:38] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[21:48:38] Process 'ExDB.exe' (ID: 5) execution has been terminated.
+[21:48:38] Process 'TitanJS.exe' (ID: 6) execution has been terminated.
+[21:48:38] Process 'GameServer.exe' (ID: 7) execution has been terminated.
+[21:48:38] Processes execution has been terminated.
+[21:49:55] Processes execution has been initialized.
+[21:49:57] Process 'MCS.exe' (ID: 1) execution has been initialized.
+[21:49:59] Process 'ChatServer.exe' (ID: 2) execution has been initialized.
+[21:50:01] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[21:50:02] Process 'eDataServer2.exe' (ID: 4) execution has been initialized.
+[21:50:03] Process 'ExDB.exe' (ID: 5) execution has been initialized.
+[21:50:04] Process 'TitanJS.exe' (ID: 6) execution has been initialized.
+[21:50:10] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[22:12:19] Process 'MCS.exe' (ID: 1) execution has been terminated.
+[22:12:19] Process 'ChatServer.exe' (ID: 2) execution has been terminated.
+[22:12:19] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[22:12:19] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[22:12:19] Process 'ExDB.exe' (ID: 5) execution has been terminated.
+[22:12:19] Process 'TitanJS.exe' (ID: 6) execution has been terminated.
+[22:12:19] Process 'GameServer.exe' (ID: 7) execution has been terminated.
+[22:12:19] Processes execution has been terminated.
+[22:13:59] Processes execution has been initialized.
+[22:14:01] Process 'MCS.exe' (ID: 1) execution has been initialized.
+[22:14:04] Process 'ChatServer.exe' (ID: 2) execution has been initialized.
+[22:14:05] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[22:14:06] Process 'eDataServer2.exe' (ID: 4) execution has been initialized.
+[22:14:07] Process 'ExDB.exe' (ID: 5) execution has been initialized.
+[22:14:09] Process 'TitanJS.exe' (ID: 6) execution has been initialized.
+[22:14:13] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[22:39:20] Process 'MCS.exe' (ID: 1) execution has been terminated.
+[22:39:20] Process 'ChatServer.exe' (ID: 2) execution has been terminated.
+[22:39:20] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[22:39:20] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[22:39:20] Process 'ExDB.exe' (ID: 5) execution has been terminated.
+[22:39:20] Process 'TitanJS.exe' (ID: 6) execution has been terminated.
+[22:39:20] Process 'GameServer.exe' (ID: 7) execution has been terminated.
+[22:39:20] Processes execution has been terminated.
+[22:39:50] Processes execution has been initialized.
+[22:39:52] Process 'MCS.exe' (ID: 1) execution has been initialized.
+[22:39:55] Process 'ChatServer.exe' (ID: 2) execution has been initialized.
+[22:39:56] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[22:39:57] Process 'eDataServer2.exe' (ID: 4) execution has been initialized.
+[22:39:59] Process 'ExDB.exe' (ID: 5) execution has been initialized.
+[22:40:00] Process 'TitanJS.exe' (ID: 6) execution has been initialized.
+[22:40:04] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[23:03:26] Process 'GameServer.exe' (ID: 7) execution has been terminated by user.
+[23:03:34] Processes execution has been initialized.
+[23:03:40] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[0:11:56] Process 'MCS.exe' (ID: 1) execution has been terminated.
+[0:11:56] Process 'ChatServer.exe' (ID: 2) execution has been terminated.
+[0:11:56] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[0:11:56] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[0:11:56] Process 'ExDB.exe' (ID: 5) execution has been terminated.
+[0:11:56] Process 'TitanJS.exe' (ID: 6) execution has been terminated.
+[0:11:56] Process 'GameServer.exe' (ID: 7) execution has been terminated.
+[0:11:56] Processes execution has been terminated.
+[0:27:59] Processes execution has been initialized.
+[0:28:01] Process 'MCS.exe' (ID: 1) execution has been initialized.
+[0:28:04] Process 'ChatServer.exe' (ID: 2) execution has been initialized.
+[0:28:05] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[0:28:06] Process 'eDataServer2.exe' (ID: 4) execution has been initialized.
+[0:28:08] Process 'ExDB.exe' (ID: 5) execution has been initialized.
+[0:28:09] Process 'TitanJS.exe' (ID: 6) execution has been initialized.
+[0:28:16] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[0:31:20] Process 'MCS.exe' (ID: 1) execution has been terminated.
+[0:31:20] Process 'ChatServer.exe' (ID: 2) execution has been terminated.
+[0:31:21] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[0:31:21] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[0:31:21] Process 'ExDB.exe' (ID: 5) execution has been terminated.
+[0:31:21] Process 'TitanJS.exe' (ID: 6) execution has been terminated.
+[0:31:21] Process 'GameServer.exe' (ID: 7) execution has been terminated.
+[0:31:21] Processes execution has been terminated.
+[0:38:33] Processes execution has been initialized.
+[0:38:36] Process 'MCS.exe' (ID: 1) execution has been initialized.
+[0:38:38] Process 'ChatServer.exe' (ID: 2) execution has been initialized.
+[0:38:39] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[0:38:40] Process 'eDataServer2.exe' (ID: 4) execution has been initialized.
+[0:38:42] Process 'ExDB.exe' (ID: 5) execution has been initialized.
+[0:38:43] Process 'TitanJS.exe' (ID: 6) execution has been initialized.
+[0:38:50] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[0:41:20] Process 'MCS.exe' (ID: 1) execution has been terminated.
+[0:41:20] Process 'ChatServer.exe' (ID: 2) execution has been terminated.
+[0:41:20] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[0:41:20] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[0:41:20] Process 'ExDB.exe' (ID: 5) execution has been terminated.
+[0:41:20] Process 'TitanJS.exe' (ID: 6) execution has been terminated.
+[0:41:20] Process 'GameServer.exe' (ID: 7) execution has been terminated.
+[0:41:20] Processes execution has been terminated.
+[0:44:19] Processes execution has been initialized.
+[0:44:21] Process 'MCS.exe' (ID: 1) execution has been initialized.
+[0:44:23] Process 'ChatServer.exe' (ID: 2) execution has been initialized.
+[0:44:24] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[0:44:26] Process 'eDataServer2.exe' (ID: 4) execution has been initialized.
+[0:44:27] Process 'ExDB.exe' (ID: 5) execution has been initialized.
+[0:44:28] Process 'TitanJS.exe' (ID: 6) execution has been initialized.
+[0:44:33] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[0:57:16] Process 'GameServer.exe' (ID: 7) execution has been terminated by user.
+[0:57:23] Processes execution has been initialized.
+[0:57:27] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[1:00:08] Process 'MCS.exe' (ID: 1) execution has been terminated.
+[1:00:08] Process 'ChatServer.exe' (ID: 2) execution has been terminated.
+[1:00:08] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[1:00:08] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[1:00:08] Process 'ExDB.exe' (ID: 5) execution has been terminated.
+[1:00:08] Process 'TitanJS.exe' (ID: 6) execution has been terminated.
+[1:00:09] Process 'GameServer.exe' (ID: 7) execution has been terminated.
+[1:00:09] Processes execution has been terminated.
+[1:03:14] Processes execution has been initialized.
+[1:03:16] Process 'MCS.exe' (ID: 1) execution has been initialized.
+[1:03:19] Process 'ChatServer.exe' (ID: 2) execution has been initialized.
+[1:03:20] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[1:03:21] Process 'eDataServer2.exe' (ID: 4) execution has been initialized.
+[1:03:23] Process 'ExDB.exe' (ID: 5) execution has been initialized.
+[1:03:24] Process 'TitanJS.exe' (ID: 6) execution has been initialized.
+[1:03:29] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[1:06:42] Process 'MCS.exe' (ID: 1) execution has been terminated.
+[1:06:42] Process 'ChatServer.exe' (ID: 2) execution has been terminated.
+[1:06:43] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[1:06:43] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[1:06:43] Process 'ExDB.exe' (ID: 5) execution has been terminated.
+[1:06:43] Process 'TitanJS.exe' (ID: 6) execution has been terminated.
+[1:06:43] Process 'GameServer.exe' (ID: 7) execution has been terminated.
+[1:06:43] Processes execution has been terminated.
+[1:16:27] Processes execution has been initialized.
+[1:16:29] Process 'MCS.exe' (ID: 1) execution has been initialized.
+[1:16:31] Process 'ChatServer.exe' (ID: 2) execution has been initialized.
+[1:16:33] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[1:16:34] Process 'eDataServer2.exe' (ID: 4) execution has been initialized.
+[1:16:35] Process 'ExDB.exe' (ID: 5) execution has been initialized.
+[1:16:37] Process 'TitanJS.exe' (ID: 6) execution has been initialized.
+[1:16:43] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[2:38:01] Process 'MCS.exe' (ID: 1) execution has been terminated.
+[2:38:01] Process 'ChatServer.exe' (ID: 2) execution has been terminated.
+[2:38:01] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[2:38:01] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[2:38:01] Process 'ExDB.exe' (ID: 5) execution has been terminated.
+[2:38:01] Process 'TitanJS.exe' (ID: 6) execution has been terminated.
+[2:38:01] Process 'GameServer.exe' (ID: 7) execution has been terminated.
+[2:38:01] Processes execution has been terminated.
+[3:15:21] Processes execution has been initialized.
+[3:15:24] Process 'MCS.exe' (ID: 1) execution has been initialized.
+[3:15:26] Process 'ChatServer.exe' (ID: 2) execution has been initialized.
+[3:15:28] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[3:15:29] Process 'eDataServer2.exe' (ID: 4) execution has been initialized.
+[3:15:30] Process 'ExDB.exe' (ID: 5) execution has been initialized.
+[3:15:32] Process 'TitanJS.exe' (ID: 6) execution has been initialized.
+[3:15:38] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[3:55:34] Process 'MCS.exe' (ID: 1) execution has been terminated.
+[3:55:34] Process 'ChatServer.exe' (ID: 2) execution has been terminated.
+[3:55:34] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[3:55:34] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[3:55:34] Process 'ExDB.exe' (ID: 5) execution has been terminated.
+[3:55:35] Process 'TitanJS.exe' (ID: 6) execution has been terminated.
+[3:55:35] Process 'GameServer.exe' (ID: 7) execution has been terminated.
+[3:55:35] Processes execution has been terminated.
+[4:37:25] Process 'MCS.exe' (ID: 1) execution has been initialized by user.
+[4:37:26] Processes execution has been initialized.
+[4:37:29] Process 'ChatServer.exe' (ID: 2) execution has been initialized.
+[4:37:33] Process 'eDataServer2.exe' (ID: 3) execution has been initialized.
+[4:37:35] Process 'eDataServer2.exe' (ID: 4) execution has been initialized.
+[4:37:37] Process 'ExDB.exe' (ID: 5) execution has been initialized.
+[4:37:38] Process 'TitanJS.exe' (ID: 6) execution has been initialized.
+[4:37:46] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[5:22:05] Process 'GameServer.exe' (ID: 7) execution has been terminated by user.
+[5:22:11] Processes execution has been initialized.
+[5:22:16] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[5:26:51] Process 'GameServer.exe' (ID: 7) execution has been terminated by user.
+[5:27:02] Processes execution has been initialized.
+[5:27:05] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[5:36:02] Process 'GameServer.exe' (ID: 7) execution has been terminated by user.
+[5:36:14] Processes execution has been initialized.
+[5:36:17] Process 'GameServer.exe' (ID: 7) execution has been initialized.
+[6:18:23] Process 'MCS.exe' (ID: 1) execution has been terminated.
+[6:18:23] Process 'ChatServer.exe' (ID: 2) execution has been terminated.
+[6:18:24] Process 'eDataServer2.exe' (ID: 3) execution has been terminated.
+[6:18:24] Process 'eDataServer2.exe' (ID: 4) execution has been terminated.
+[6:18:24] Process 'ExDB.exe' (ID: 5) execution has been terminated.
+[6:18:24] Process 'TitanJS.exe' (ID: 6) execution has been terminated.
+[6:18:24] Process 'GameServer.exe' (ID: 7) execution has been terminated.
+[6:18:24] Processes execution has been terminated.
+-=-=-=-=-= End write Logs: 01.02.2013 8:12:57 =-=-=-=-=-
+
+
