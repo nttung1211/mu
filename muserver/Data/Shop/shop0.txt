@@ -1,0 +1,30 @@
+﻿//Shop0 [Lora] ������
+
+7 5 5 0 0 1 1 //Leather Helm
+7 0 5 0 0 1 1 //Bronze Helm
+7 6 5 0 0 1 1 //Scale Helm
+7 8 5 0 0 1 1 //Brass Helm
+8 5 5 0 0 1 1 //Leather Armor
+8 0 5 0 0 1 1 //Bronze Armor
+8 6 5 0 0 1 1 //Scale Armor
+8 8 5 0 0 1 1 //Brass Armor
+9 0 5 0 0 1 1 //Bronze Pants
+9 6 5 0 0 1 1 //Scale Pants
+9 8 5 0 0 1 1 //Brass Pants
+9 5 5 0 0 1 1 //Leather Pants
+10 0 5 0 0 1 1 //Bronze Gloves
+10 6 5 0 0 1 1 //Scale Gloves
+10 8 5 0 0 1 1 //Brass Gloves
+10 5 5 0 0 1 1 //Leather Gloves
+11 0 5 0 0 1 1 //Bronze Boots
+11 6 5 0 0 1 1 //Scale Boots
+11 8 5 0 0 1 1 //Brass Boots
+11 5 5 0 0 1 1 //Leather Boots
+1 2 5 0 1 1 1 //Double Axe
+1 4 5 0 1 1 1 //Fairy Axe
+0 4 5 0 1 1 1 //Sword Of Assassin
+0 3 5 0 1 1 1 //Katana
+0 6 5 0 1 1 1 //Gladius
+0 7 5 0 1 1 1 //Falchion
+
+end

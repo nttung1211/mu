@@ -1,0 +1,10 @@
+// Index
+// ConnectNotice; NoticeType;
+0
+"Welcome to MuFly"	0
+end
+// Index
+// GameNoticeReminder; NoticeType; NoticeTime;
+1
+//"1"	4	180
+end

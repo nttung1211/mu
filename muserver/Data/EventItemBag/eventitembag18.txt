@@ -1,0 +1,69 @@
+//旨收收收收收收收收收收收收收收收收收收收收收收收收收收收收收收收收收收收收收收收旬
+//早 Erohim Drop Settings                                                         早
+//曲收收收收收收收收收收收收收收收收收收收收收收收收收收收收收收收收收收收收收收收旭
+//---------------------------------------------------------------------------------
+// MapSettings
+//---------------------------------------------------------------------------------
+0
+//[MapIndex] [Drop Flag] [Min Monster Level] [Max MonsterLevel]
+	0	0	0	1000	//	Lorencia
+	1	0	0	1000	//	Dungeon
+	2	0	0	1000	//	Devias
+	3	0	0	1000	//	Noria
+	4	0	0	1000	//	Losttower
+	5	0	0	1000	//	Exile
+	6	0	0	1000	//	Stadium
+	7	0	0	1000	//	Atlans
+	8	0	0	1000	//	Tarkan
+	9	0	0	1000	//	Devil Square
+	10	0	0	1000	//	Icarus
+end
+//---------------------------------------------------------------------------------
+// Drop Settings
+//---------------------------------------------------------------------------------
+1
+//[EventName] [DropZen] [EventItemType] [EventItemIndex] [EventItemLevel] [EventItemDropRate] [ItemDropRate] [ExItemDropRate]
+	"Erohim"	1000000	0	0	0	0	100	1
+end
+//---------------------------------------------------------------------------------
+// Item Drop Settings
+//---------------------------------------------------------------------------------
+2
+//[Index] [Type] [MinLevel] [MaxLevel] [Skill] [Luck] [Option] [ExItemflag]																			
+
+	0	22	0	3	1	1	1	1 	// Bone Blade
+	0	23	0	3	1	1	1	1 	// Explosion Blade
+	2	14	0	3	1	1	1	1 	// Solay Scepter
+	2	16	0	3	0	1	1	1 	// Mace of Exillum
+	4	21	0	3	1	1	1	1 	// Sylph Wind Bow
+	5	12	0	3	1	1	1	1 	// Grand Viper Staff
+
+	7	29	4	8	0	1	1	1 //Excellent Dragon Knight Helm
+	7	30	4	8	0	1	1	1 //Excellent Venom Mist Helm
+	7	31	4	8	0	1	1	1 //Excellent Sylphid Ray Helm
+	7	33	4	8	0	1	1	1 //Excellent Sunlight Helm
+ 
+	8	29	4	8	0	1	1	1 //Excellent Dragon Knight armor
+	8	30	4	8	0	1	1	1 //Excellent Venom Mist armor
+	8	31	4	8	0	1	1	1 //Excellent Sylphid Ray armor
+	8       32      4	8	0	1       1       1 //Excellent Volkano armor
+	8       33	4	8	0	1	1	1 //Excellent Sunlight armor
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          
+	9	29	4	8	0	1	1	1 //Excellent Dragon Knight Pants
+	9	30	4	8	0	1	1	1 //Excellent Venom Pants
+	9	31	4	8	0	1	1	1 //Excellent Sylphid Ray Pants
+	9	32	4	8	0	1	1	1 //Excellent Volkano Pants
+	9	33	4	8	0	1	1	1 //Excellent Sunlight Pants
+
+	10	29	4	8	0	1	1	1 //Excellent Dradon Knight Gloves
+	10	30	4	8	0	1	1	1 //Excellent Venom Gloves
+	10	31	4	8	0	1	1	1 //Excellent Sylphid Ray Gloves
+	10	32	4	8	0	1	1	1 //Excellent Volkano Gloves
+	10	33	4	8	0	1	1	1 //Excellent Sunlight Gloves
+
+	11	29	4	8	0	1	1	1 //Excellent Dragon Knight Boots
+	11	30	4	8	0	1	1	1 //Excellent Venom Boots
+	11	31	4	8	0	1	1	1 //Excellent Sylphid Ray Boots
+	11	32	4	8	0	1	1	1 //Excellent Volkano Boots
+	11	33	4	8	0	1	1	1 //Excellent Sunlight Boots		
+end			

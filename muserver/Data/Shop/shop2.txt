@@ -1,0 +1,26 @@
+//Shop2 [Lora] mage
+//
+7 2 5 0 0 1 1 //Pad Helm
+7 4 5 0 0 1 1 //Bone Helm
+6 0 5 0 0 1 1 //Small Shield
+6 4 5 0 0 1 1 //Buckler
+8 2 5 0 0 1 1 //Pad Armor
+8 4 5 0 0 1 1 //Bone Armor
+6 1 5 0 0 1 1 //Horn Shield
+6 6 5 0 0 1 1 //Skull Shield
+9 2 5 0 0 1 1 //Pad Pants
+9 4 5 0 0 1 1 //Bone Pants
+5 1 5 0 0 1 1 //Angelic Staff
+5 2 5 0 0 1 1 //Serpent Staff
+10 2 5 0 0 1 1 //Pad Gloves
+10 4 5 0 0 1 1 //Bone Gloves
+5 3 5 0 0 1 1 //Lightning Staff
+5 4 5 0 0 1 1 //Gorgon Staff
+11 2 5 0 0 1 1 //Pad Boots
+11 4 5 0 0 1 1 //Bone Boots
+15 3 0 0 0 0 0 //Fireball Spell
+15 10 0 0 0 0 0 //Power Wave Spell
+15 1 0 0 0 0 0 //Meteorite Spell
+15 2 0 0 0 0 0 //Lightning Spell
+5 0 5 0 0 1 1 //Skull Staff
+end

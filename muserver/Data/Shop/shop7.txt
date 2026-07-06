@@ -1,0 +1,32 @@
+//Shop7 [Davias] Wizard
+
+7 7 5 0 0 1 1 //Sphinx Helm
+7 3 5 0 0 1 1 //Legendary Helm
+7 26 4 0 0 1 1 //Adamantine Mask
+7 27 5 0 0 1 1 //Dark Steel Mask
+8 7 5 0 0 1 1 //Sphinx Armor
+8 3 5 0 0 1 1 //Legendary Armor
+8 26 5 0 0 1 1 //Adamantine Armor
+8 27 5 0 0 1 1 //Dark Steel Armor
+9 3 5 0 0 1 1 //Legendary Pants
+9 7 5 0 0 1 1 //Sphinx Pants
+9 26 5 0 0 1 1 //Adamantine Pants
+9 27 5 0 0 1 1 //Dark Steel Pants
+10 3 5 0 0 1 1 //Legendary Gloves
+10 7 5 0 0 1 1 //Sphinx Gloves
+10 26 5 0 0 1 1 //Adamantine Gloves
+10 27 5 0 0 1 1 //Dark Steel Gloves
+11 3 5 0 0 1 1 //Legendary Boots
+11 7 5 0 0 1 1 //Sphinx Boots
+11 26 5 0 0 0 1 //Adamantine Boots
+11 27 5 0 0 1 1 //Dark Steel Boots
+6 14 5 0 1 1 1 //Legendary Shield
+5 5 5 0 0 1 1 //Legendary Staff
+5 6 5 0 0 1 1 //Resurrection Staff
+2 8 5 0 1 1 1 //Battle Scepter
+2 9 5 0 1 1 1 //Master Scepter
+2 10 5 0 1 1 1 //Great Scepter
+2 11 5 0 1 1 1 //Lord Scepter
+
+
+end

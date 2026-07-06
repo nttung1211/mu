@@ -1,0 +1,11 @@
+[11:02:54] ClientCore() Creating class
+[11:02:54] ClientCore() socket created.
+[11:02:55] ClientCore() Connection(127.0.0.1:7511). Error number: 10061
+[11:02:57] ClientCore() Connection(127.0.0.1:7511). Error number: 10061
+[11:03:08] ClientCore() Creating class
+[11:03:08] ClientCore() socket created.
+[11:03:08] ClientCore() Connected to Launcher.
+[11:03:08] ClientCore()  Win Rect
+[11:04:13] ClientCore() Connection aborted.
+[11:04:13] ClientCore() Closing connection
+[11:04:13] ClientCore() socket created.

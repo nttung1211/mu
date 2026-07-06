@@ -1,0 +1,8 @@
+[09:40:03] ClientCore() Creating class
+[09:40:03] ClientCore() socket created.
+[09:40:04] ClientCore() Connection(127.0.0.1:7511). Error number: 10061
+[09:40:06] ClientCore() Connection(127.0.0.1:7511). Error number: 10061
+[20:49:00] ClientCore() Creating class
+[20:49:00] ClientCore() socket created.
+[20:49:01] ClientCore() Connection(127.0.0.1:7511). Error number: 10061
+[20:49:03] ClientCore() Connection(127.0.0.1:7511). Error number: 10061

@@ -1,0 +1,169 @@
+//┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+//┃ Hear of DarkLord Drop Settings                                               ┃
+//┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+//[Index] [Number][Level] [Skill] [Luck] [Option]
+
+
+0	16	8	1	1	1  // Sword of Destruction DK MG
+2	11	8	1	1	1  // Lord Scepter
+2	7	8	1	1	1  // Elemental Mace
+4	16	8	1	1	1  // Saint Crossbow 
+5	6	8	1	1	1  // Resurrection Staff
+4	5	8	0	1	1  // Silver Bow 
+//
+6	5	8	1	1	1  // Dragon Slayer Shield
+6	8	8	1	1	1  // Tower Shield
+6	8	8	1	1	1  // Serpent Shield
+6	10	8	1	1	1  // Large Round Shield
+//
+7	9	8	0	1	1  // Plate Helm DK MG
+8	9	8	0	1	1  // Plate Armor 
+9	9	8	0	1	1  // Plate Pants 
+10	9	8	0	1	1  // Plate Gloves 
+11	9	8	0	1	1  // Plate Bots 
+//
+7	26	8	0	1	1  // Adamantine Helm DL
+8	26	8	0	1	1  // Adamantine Armor 
+9	26	8	0	1	1  // Adamantine Pants 
+10	26	8	0	1	1  // Adamantine Gloves 
+11	26	8	0	1	1  // Adamantine Bots 
+//
+7	3	8	0	1	1  // Legendary Helm DW MG
+8	3	8	0	1	1  // Legendary Armor
+9	3	8	0	1	1  // Legendary Pants
+10	3	8	0	1	1  // Legendary Gloves
+11	3	8	0	1	1  // Legendary bots
+//
+7	1	8	0	1	1  // Dragon Helm DK MG
+8	1	8	0	1	1  // Dragon Armor
+9	1	8	0	1	1  // Dragon Pants
+10	1	8	0	1	1  // Dragon Gloves
+11	1	8	0	1	1  // Dragon Bots
+//
+7	14	8	0	1	0  // Guardian Helm
+8	14	8	0	1	0  // Guardian Armor
+9	14	8	0	1	0  // Guardian Pants
+10	14	8	0	1	0  // Guardian Gloves
+11	14	8	0	1	0  // Guardian Bots
+//
+8	15	8	0	1	1  // Storm Crow Armor 
+9	15	8	0	1	1  // Storm Crow Pants 
+10	15	8	0	1	1  // Storm Crow Gloves 
+11	15	8	0	1	1  // Storm Crow Bots
+
+14 13 0 0 0 0 // Jewel of Bless
+14 14 0 0 0 0 // Jewel of Soul
+12 15 0 0 0 0 // Jewel of Haos
+
+	14	46	0	0	0	0		//Jack O'Lantern Bless Scroll
+	14	47	0	0	0	0	//Jack O'Lantern Rage Scroll
+	14	48	0	0	0	0	//Jack O'Lantern Scream Scroll
+	14	49	0	0	0	0 //Jack O'Lantern Food Scroll
+	14	50	0	0	0	0 //Jack O'Lantern Drink Scroll
+	13	40	0	0	0	0 //Jack O'Lantern Ring
+// 법사방어구
+7 2 7 80 0 0 // Pad Helm +7
+7 2 8 60 0 0 // Pad Helm +8
+8 2 7 80 0 0 // Pad Armor +7
+8 2 8 60 0 0 // Pad Armor +8
+9 2 7 80 0 0 // Pad Pants +7
+9 2 8 60 0 0 // Pad Pants +8
+10 2 7 80 0 0 // Pad Gloves +7
+10 2 8 60 0 0 // Pad Gloves +8
+11 2 7 80 0 0 // Pad Bots +7
+11 2 8 60 0 0 // Pad Bots +8
+
+7 4 7 70 0 0 // Bone Helm +7
+7 4 8 50 0 0 // Bone Helm +8
+8 4 7 70 0 0 // Bone Armor +7
+8 4 8 50 0 0 // Bone Armor +8
+9 4 7 70 0 0 // Bone Pants +7
+9 4 8 50 0 0 // Bone Pants +8
+10 4 7 70 0 0 // Bone Gloves +7
+10 4 8 50 0 0 // Bone Gloves +8
+11 4 7 70 0 0 // Bone  Bots +7
+11 4 8 50 0 0 // Bone Bots +8
+
+7 7 7 60 0 0 // Sphinx Helm +7
+7 7 8 40 0 0 // Sphinx Helm +8
+8 7 7 60 0 0 // Sphinx Armor +7
+8 7 8 40 0 0 // Sphinx Armor +8
+9 7 7 60 0 0 // Sphinx Pants +7
+9 7 8 40 0 0 // Sphinx Pants +8
+10 7 7 60 0 0 // Sphinx Gloves +7
+10 7 8 40 0 0 // Sphinx Gloves +8
+11 7 7 60 0 0 // Sphinx Bots +7
+11 7 8 40 0 0 // Sphinx Bots +8
+
+// 법사무기
+5 0 5 80 0 0 // Skull Staff +5
+5 0 6 70 0 0 // Skull Staff +6
+5 1 5 70 0 0 // Angelic Staff +5
+5 1 6 60 0 0 // Angelic Staff +6
+5 2 5 60 0 0 // Serpent Staff +5
+5 2 6 50 0 0 // Serpent Staff +6
+5 3 5 50 0 0 // Thunder Staff +5
+5 3 6 40 0 0 // Thunder Staff +6
+
+// 요정방어구
+7 10 7 80 0 0 // Vine Helm +7
+7 10 8 60 0 0 // Vine Helm +8
+8 10 7 80 0 0  // Vine Armor +7
+8 10 8 60 0 0 // Vine Armor +8
+9 10 7 80 0 0 // Vine Pants +7
+9 10 8 60 0 0 // Vine Pants +8
+10 10 7 80 0 0 // Vine Gloves +7
+10 10 8 60 0 0 // Vine Gloves +8
+11 10 7 80 0 0 // Vine Bots +7
+11 10 8 60 0 0 // Vine Bots +8
+
+7 11 7 70 0 0 // Silk Helm +7
+7 11 8 50 0 0 // Silk Helm +8
+8 11 7 70 0 0 // Silk Armor +7
+8 11 8 50 0 0 // Silk Armor +8
+9 11 7 70 0 0 // Silk Pants +7
+9 11 8 50 0 0 // Silk Pants +8
+10 11 7 70 0 0 // Silk Gloves +7
+10 11 8 50 0 0 // Silk Gloves +8
+11 11 7 70 0 0 // Silk Bots +7
+11 11 8 50 0 0 // Silk Bots +8
+
+7 12 7 60 0 0 // Wind Helm +7
+7 12 8 40 0 0 // Wind Helm +8
+8 12 7 60 0 0 // Wind Armor +7
+8 12 8 40 0 0 // Wind Armor +8
+9 12 7 60 0 0 // Wind Pants +7
+9 12 8 40 0 0 // Wind Pants +8
+10 12 7 60 0 0 // Wind Gloves +7
+10 12 8 40 0 0 // Wind Gloves +8
+11 12 7 60 0 0 // Wind Bots +7
+11 12 8 40 0 0 // Wind Bots +7
+
+// 요정무기
+4 2 5 70 0 0 // Elven Bow +5
+4 2 6 60 0 0 // Elven Bow +6
+4 3 5 60 0 0 // Battle Bow +5
+4 3 6 50 0 0  // Battle Bow +6
+4 4 5 50 0 0 // Tiger Bow +5
+4 4 6 40 0 0 // Tiger Bow +6
+4 5 5 40 0 0 // Silver Bow +5
+4 5 6 30 0 0 // Silver Bow +6
+
+// 다크로드방어구
+7 25 7 80 0 0 // Light Plate Helm +7
+7 25 8 60 0 0 // Light Plate Helm +8
+8 25 7 80 0 0 // Light Plate Armor +7
+8 25 8 60 0 0 // Light Plate Armor +8
+9 25 7 80 0 0 // Light Plate Pants +7
+9 25 8 60 0 0 // Light Plate Pants +8
+10 25 7 80 0 0 // Light Plate Gloves +7
+10 25 8 60 0 0 // Light Plate Gloves +8
+11 25 7 80 0 0 // Light Plate Bots +7
+11 25 8 60 0 0 // Light Plate Bots +8
+ 
+// 다크로드무기
+2 8 5 70 0 0 // Battle Scepter +5
+2 8 6 50 0 0 // Battle Scepter +6
+
+

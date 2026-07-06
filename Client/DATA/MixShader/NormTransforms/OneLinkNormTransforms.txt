@@ -1,0 +1,12 @@
+#!Start
+#0. 
+
+#!End #####################################################################################
+
+#!Start
+#1. 
+DP3 RST_NORMAL.x, IPT_NORM, EnvParam[Addr.x];
+DP3 RST_NORMAL.y, IPT_NORM, EnvParam[Addr.x+1];
+DP3 RST_NORMAL.z, IPT_NORM, EnvParam[Addr.x+2];
+
+#!End #####################################################################################
